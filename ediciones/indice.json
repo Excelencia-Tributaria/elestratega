@@ -1,0 +1,16 @@
+[
+ {
+  "fecha": "2026-12-30",
+  "texto": "Miércoles 30 de diciembre de 2026",
+  "numero": 2,
+  "titular": "Mañana vencen tres plazos que tocan al transporte, a la nómina y a la factura",
+  "audio": true
+ },
+ {
+  "fecha": "2026-12-29",
+  "texto": "Martes 29 de diciembre de 2026",
+  "numero": 1,
+  "titular": "El SRI endurece el pago de la renta y separa el IVA retenido",
+  "audio": false
+ }
+]

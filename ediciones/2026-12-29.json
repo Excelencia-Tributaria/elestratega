@@ -1,0 +1,1477 @@
+{
+ "fecha": "2026-12-29",
+ "fechaTexto": "Martes 29 de diciembre de 2026",
+ "numero": 1,
+ "actualizacion": null,
+ "portada": {
+  "principal": "r49",
+  "laterales": [
+   "alivio",
+   "isd",
+   "credito",
+   "nino"
+  ],
+  "cuadro": [
+   [
+    "Hasta USD 500",
+    "Se paga completo al declarar. Si no, la declaración se tiene por no presentada."
+   ],
+   [
+    "Más de USD 500",
+    "Queda fuera de esta regla. La multa por declarar tarde no cambia."
+   ]
+  ]
+ },
+ "agenda": [
+  [
+   "31 dic",
+   "Vencen el RUC y la placa en la factura del transporte comercial, y el registro del Plan de Igualdad"
+  ],
+  [
+   "1 ene",
+   "Cambian el RIMPE y la tabla de renta; rige la ley de chips de EE. UU."
+  ],
+  [
+   "4 ene",
+   "Empieza la nueva regla de pago de la renta"
+  ],
+  [
+   "8 ene",
+   "Se habilita el formulario del 1% de la matrícula"
+  ],
+  [
+   "12 ene",
+   "Nuevo precio de los combustibles"
+  ],
+  [
+   "25 ene",
+   "EE. UU. inicia audiencias sobre aranceles que tocan al camarón"
+  ]
+ ],
+ "analisis": {
+  "titulo": "El primer trimestre será una prueba de caja",
+  "parrafos": [
+   "Tres cambios llegan casi juntos. El SRI exige pagar en el momento de declarar, los décimos pasarían a llevar aportes al IESS y los insumos importados ya pagan 5% de ISD. Ninguno cambia por sí solo el rumbo de una empresa. Sumados, adelantan salidas de dinero.",
+   "El Niño agrega presión por otro lado: vías dañadas, menos maíz y un Estado que debe reconstruir en un año con pagos fuertes de deuda. No hay prueba de que una cosa cause la otra, pero todas coinciden en el mismo trimestre.",
+   "Lo más probable es que la inflación suba desde el 2,0% actual, primero en alimentos. El argumento en contra es que los precios casi no se han movido y que las importaciones pueden cubrir el faltante. La inflación de enero dará la primera respuesta."
+  ]
+ },
+ "secciones": {
+  "Impuestos": [
+   "r49",
+   "isd",
+   "alivio",
+   "rimpe",
+   "transporte",
+   "tabla",
+   "ice",
+   "carros1"
+  ],
+  "Empresas": [
+   "camaron",
+   "puertos",
+   "china",
+   "corea",
+   "granterra",
+   "inversion",
+   "organico"
+  ],
+  "Economía": [
+   "credito",
+   "fmi",
+   "maiz",
+   "proy",
+   "salario",
+   "iess",
+   "expo",
+   "petroleo",
+   "wall"
+  ],
+  "Mundo": [
+   "chips",
+   "cuba",
+   "colombia",
+   "peru"
+  ],
+  "País": [
+   "nino",
+   "gasolina",
+   "toque"
+  ]
+ },
+ "notas": [
+  {
+   "id": "nino",
+   "fecha": "29 dic",
+   "titulo": "El Niño obliga a evacuar 65 zonas de riesgo y ya deja 111 muertos",
+   "bajada": "El Gobierno ordenó a los municipios sacar a la población de los sectores expuestos. Hay 384.967 personas afectadas y lo peor de las lluvias se espera entre enero y febrero.",
+   "parrafos": [
+    "El presidente Daniel Noboa encabezó en Guayaquil una sesión extraordinaria del COE Nacional, que dispuso evacuaciones preventivas, temporales y obligatorias. Gestión de Riesgos entrega a los municipios más de 65 informes técnicos sobre lugares expuestos a inundaciones y deslizamientos. Policía y Fuerzas Armadas cuidarán los albergues y las viviendas desocupadas.",
+    "Desde la alerta roja del 29 de agosto se cuentan 111 fallecidos, dos desaparecidos y 191.735 damnificados. Hay 96.970 viviendas con daños, 23 puentes destruidos y más de 100 kilómetros de vías afectadas. Los deslizamientos del 24 y 25 de diciembre mataron a 17 personas en Esmeraldas.",
+    "La cuenta económica apenas empieza. El Ministerio de Desarrollo Económico y Productivo estimó en octubre que un evento como el de 1997 y 1998 costaría USD 6.004 millones, 4,4% del PIB. El país tiene créditos contingentes por hasta USD 980 millones. Entre ellos está el de la CAF por USD 200 millones, con un primer desembolso previsto de hasta USD 50 millones."
+   ],
+   "significa": "Los USD 6.004 millones son un escenario, no el daño medido. Si se acercara a esa cifra, el Estado tendría cubierta cerca de una sexta parte con créditos ya listos.",
+   "fuentes": [
+    [
+     "Vistazo, cifras",
+     "https://www.vistazo.com/actualidad/2026-12-29-fenomeno-el-nino-deja-111-fallecidos-384-000-personas-impactadas-ecuador-DL11388478"
+    ],
+    [
+     "Vistazo, evacuación",
+     "https://www.vistazo.com/actualidad/2026-12-29-el-nino-ecuador-coe-nacional-dispone-evacuacion-obligatoria-poblacion-zonas-riesgo-GL11388608"
+    ],
+    [
+     "La República",
+     "https://www.larepublica.ec/blog/2026/12/29/noboa-encabeza-sesion-del-coe-en-guayas-y-dispone-evacuaciones-preventivas-ante-el-fenomeno-de-el-nino/"
+    ],
+    [
+     "Radio Pichincha",
+     "https://www.radiopichincha.com/ecuador-deuda-fmi-2027-emergencia-el-nino/"
+    ],
+    [
+     "Forbes Ecuador",
+     "https://www.forbes.com.ec/today/us-200-millones-caf-emergencias-ocasionadas-nino-n105261"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Personas afectadas por provincia",
+    "filas": [
+     [
+      "Los Ríos",
+      119749
+     ],
+     [
+      "Guayas",
+      82426
+     ],
+     [
+      "Manabí",
+      73099
+     ],
+     [
+      "Esmeraldas",
+      54096
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "maiz",
+    "fmi",
+    "gasolina"
+   ]
+  },
+  {
+   "id": "gasolina",
+   "fecha": "29 dic",
+   "titulo": "Quito cumple otro día de filas por gasolina Extra",
+   "bajada": "Petroecuador sube el despacho a 920.000 galones diarios hasta el 31. La refinería de Esmeraldas sigue parada.",
+   "parrafos": [
+    "La escasez de Extra se repitió este martes en Quito, después de un fin de semana de filas largas también en Ibarra. Petroecuador amplió los horarios del terminal El Beaterio y da prioridad a Pichincha, Imbabura y Carchi.",
+    "El origen está en Esmeraldas. Las lluvias del 25 de diciembre inundaron la refinería, la empresa declaró fuerza mayor y todas las unidades quedaron en 0%. El reinicio está previsto entre el miércoles 30 y el jueves 31. La descarga de combustible importado se normalizó el domingo 27.",
+    "Las versiones no coinciden. El ministro Juan Carlos Blum niega desabastecimiento y atribuye los retrasos a las vías dañadas. Los distribuidores hablan de restricciones de despacho y de estaciones que recibieron hasta 22% menos de lo que necesitaban."
+   ],
+   "significa": "Con la refinería parada, el país depende más del combustible importado. Si el arranque se retrasa, el problema pasa de logístico a fiscal.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/petroecuador-despacho-gasolina-extra-escasez-beaterio-quito-140544/"
+    ],
+    [
+     "El Universo",
+     "https://www.eluniverso.com/economia/industrias/situacion-reanudacion-operaciones-refineria-esmeraldas-fenomeno-de-el-nino-ministro-juan-carlos-blum-nota/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "nino",
+    "petroleo",
+    "transporte"
+   ]
+  },
+  {
+   "id": "toque",
+   "fecha": "29 dic",
+   "titulo": "Toque de queda en seis provincias del 4 al 10 de enero",
+   "bajada": "Regiría de medianoche a cinco de la mañana en Guayas, El Oro, Manabí, Santa Elena, Los Ríos y Esmeraldas.",
+   "parrafos": [
+    "El ministro del Interior, John Reimberg, anunció la medida por operativos contra el crimen organizado. Aún debe oficializarla un decreto del Presidente.",
+    "Podrán circular el personal de salud y de emergencias, los fiscales y abogados acreditados para audiencias de flagrancia y los medios de comunicación que acompañen a la fuerza pública.",
+    "La nota no menciona excepciones para la carga, los puertos ni las fábricas con turno nocturno."
+   ],
+   "significa": "Toca a las provincias que concentran puertos, camarón y banano. Lo que decida el decreto sobre la carga y los turnos definirá el costo para las empresas.",
+   "fuentes": [
+    [
+     "La República",
+     "https://www.larepublica.ec/blog/2026/12/29/reimberg-anuncia-toque-de-queda-nocturno-en-seis-provincias-desde-enero-por-operativos-contra-el-crimen/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "puertos",
+    "camaron",
+    "transporte"
+   ]
+  },
+  {
+   "id": "maiz",
+   "fecha": "28 dic",
+   "titulo": "El maíz alcanza hasta enero y el pollo podría encarecerse",
+   "bajada": "Los fabricantes de balanceado temen perder hasta 80% de la cosecha por las lluvias.",
+   "parrafos": [
+    "Aprobal, el gremio de alimento balanceado, calcula que entre abril y septiembre recibiría 150.000 toneladas de maíz nacional, frente a las 750.000 habituales. Las reservas alcanzan hasta mediados o fines de enero.",
+    "Entre fines de enero y febrero llegarán 165.000 toneladas importadas, que estirarían el abastecimiento hasta mediados de marzo. El gremio pide al Gobierno reconocer el déficit y autorizar más importaciones.",
+    "Los Ríos, Manabí y Guayas producen 87% del maíz del país. Son también las provincias con más afectados por El Niño."
+   ],
+   "significa": "El maíz es la base del alimento de pollos y cerdos. Si sube, el efecto llega a la canasta familiar con algunas semanas de retraso.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/fenomeno-nino-amenaza-produccion-maiz-encarece-pollo-cerdo-ecuador-140413/"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Maíz nacional para balanceado, abril a septiembre, toneladas",
+    "filas": [
+     [
+      "Año normal",
+      750000
+     ],
+     [
+      "2027, previsto",
+      150000
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "nino",
+    "peru",
+    "salario"
+   ]
+  },
+  {
+   "id": "fmi",
+   "fecha": "28 dic",
+   "titulo": "Ecuador pagará USD 1.762 millones al FMI en 2027",
+   "bajada": "El economista Marco Flores advierte que el presupuesto prevé casi USD 15 para deuda por cada dólar de obra pública.",
+   "parrafos": [
+    "Según su análisis, el Fondo desembolsaría hasta USD 1.264 millones el próximo año. Entonces saldrían del país unos USD 498 millones más de los que entrarían. La diferencia superaría los USD 1.000 millones si no llega el crédito de resiliencia, atado a reformas.",
+    "La proforma 2027 destina USD 13.701 millones a capital e intereses de la deuda y USD 925 millones a obras públicas. El plan oficial de endeudamiento prevé contratar USD 13.843 millones: 7.700 millones dentro del país y 6.144 millones fuera.",
+    "Flores propone cinco medidas para liberar hasta USD 2.582 millones y atender la emergencia. Aclara que no se trata de una condonación."
+   ],
+   "significa": "Buena parte de la deuda nueva servirá para pagar la anterior. Los USD 7.700 millones en bonos internos compiten con las empresas por el ahorro local.",
+   "fuentes": [
+    [
+     "Radio Pichincha",
+     "https://www.radiopichincha.com/ecuador-deuda-fmi-2027-emergencia-el-nino/"
+    ],
+    [
+     "Primicias, plan de deuda",
+     "https://www.primicias.ec/economia/deuda-externa-interna-endeudamiento-gobierno-noboa-presupuesto2027-plan-endeudamiento-gobierno-136761/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "nino",
+    "iess",
+    "r49"
+   ]
+  },
+  {
+   "id": "iess",
+   "fecha": "28 dic",
+   "titulo": "Los fondos para pensiones podrían agotarse en 2028",
+   "bajada": "Nataly Morillo propone un pacto social y anuncia detalles para enero.",
+   "parrafos": [
+    "El IESS tiene 4,32 afiliados por cada pensionista, cuando necesitaría 7,8 para tener liquidez, dijo Morillo. Los afiliados crecen 1,1% al año y los jubilados, 5,1%.",
+    "Un estudio actuarial publicado en noviembre advierte que el ahorro para pensiones podría terminarse en 2028. El déficit proyectado ya supera el tamaño de la economía.",
+    "La Ley de Alivio Financiero, aprobada el 23 de diciembre, añade aportes sobre los décimos. Morillo reconoce que eso da liquidez a corto plazo, pero no resuelve el fondo. La ley aún no consta publicada en el Registro Oficial."
+   ],
+   "significa": "Un pacto así discutiría edad, aportes y contribución del Estado. Es la reforma con más efecto sobre el costo de la nómina en los próximos años.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/politica/pacto-social-iess-reformas-asamblea-nataly-morillo-140409/"
+    ],
+    [
+     "El Comercio, ley",
+     "https://www.elcomercio.com/actualidad/negocios/ley-de-alivio-financiero-con-descuentos-a-decimos-cuando-entra-en-vigor/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "alivio",
+    "fmi",
+    "salario"
+   ]
+  },
+  {
+   "id": "salario",
+   "fecha": "28 dic",
+   "titulo": "El salario básico de USD 500 mueve multas, pensiones y aportes",
+   "bajada": "Sube USD 18 desde enero y arrastra otros valores que se calculan con esa base.",
+   "parrafos": [
+    "El aporte mensual al IESS por un trabajador que gana el básico pasa de USD 99,29 a USD 103. El empleador pone USD 55,75 y el trabajador, USD 47,25. El décimo cuarto sube a USD 500.",
+    "La pensión alimenticia mínima por un hijo pasa de USD 135,53 a USD 140,60. También suben las multas de tránsito, porque son un porcentaje del salario básico.",
+    "Los topes de vivienda con crédito preferente suben a USD 89.000 para interés social y a USD 114.500 para interés público, con tasa de hasta 4,99%."
+   ],
+   "significa": "El aumento es de 3,7%, por encima de la inflación anual de 2,0% a noviembre: quien gana el básico recupera poder de compra.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/ecuador-salario-basico-aportes-iess-multas-transito-pensiones-alimenticias-hipotecarios-vip-vis-140421/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "alivio",
+    "iess",
+    "colombia"
+   ]
+  },
+  {
+   "id": "proy",
+   "fecha": "29 dic",
+   "titulo": "2027 llegaría con menos consumo y más importaciones",
+   "bajada": "El Banco Central y el FMI prevén un crecimiento de 2,5%. Un El Niño fuerte lo bajaría a 1,1%.",
+   "parrafos": [
+    "El consumo de los hogares crecería 2,7%, después de 3,3% este año. Los depósitos privados aumentarían 6,5%, menos que el 9,1% de 2026.",
+    "El crédito subiría 6,3%, cerca de USD 5.000 millones. Las importaciones no petroleras crecerían 4,6%, empujadas por la compra de maquinaria.",
+    "El Gobierno espera recaudar 33% más de impuesto a la renta que en el presupuesto codificado de 2026. En el gasto, salud subiría 18,8%."
+   ],
+   "significa": "Son proyecciones hechas antes de los daños de diciembre. Lo más probable es que se revisen.",
+   "fuentes": [
+    [
+     "Diligence Diario",
+     "https://www.diligence.ec/p/diligence-diario-29-de-diciembre-3ae"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "nino",
+    "credito",
+    "fmi"
+   ]
+  },
+  {
+   "id": "r49",
+   "fecha": "29 dic",
+   "titulo": "El SRI endurece el pago de la renta y separa el IVA retenido",
+   "bajada": "La Resolución 49 ya está en el Registro Oficial. La regla de renta rige para lo que se presente desde el 4 de enero.",
+   "parrafos": [
+    "Quien declare renta con un valor por pagar de hasta un salario básico, USD 500 en 2027, deberá cancelarlo completo. Si no, la declaración se tendrá por no presentada. Los montos mayores quedan fuera de esta regla.",
+    "El IVA retenido a terceros se declarará con códigos propios: 2042 si es mensual y 2043 si es semestral. Se paga junto con el IVA de las ventas.",
+    "Los exportadores pierden la excepción que les permitía declarar el IVA sin pagarlo. La norma no precisa desde qué período."
+   ],
+   "significa": "El SRI busca cobrar en el momento de la declaración. No sube ningún impuesto, pero adelanta la salida de caja.",
+   "fuentes": [
+    [
+     "Resolución 49, SRI",
+     "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar?id=0636a4c3-35a7-41a8-bb64-ab7680ac9155&nombre=NAC-DGERCGC26-00000049.pdf"
+    ],
+    [
+     "PBP",
+     "https://www.pbplaw.com/publicaciones/qu%C3%A9-cambios-introduce-el-sri-en-las-declaraciones-de-iva-y-de-impuesto-a-la-renta/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "rimpe",
+    "isd",
+    "fmi"
+   ]
+  },
+  {
+   "id": "rimpe",
+   "fecha": "29 dic",
+   "titulo": "El SRI moverá de categoría a contribuyentes del RIMPE",
+   "bajada": "El cambio será automático el 1 de enero, según los ingresos de 2026 y los años en el régimen.",
+   "parrafos": [
+    "Un negocio popular que facturó más de USD 20.000 pasará a emprendedor. Quien superó los USD 300.000 saldrá al régimen general.",
+    "También saldrán los emprendedores que cumplan tres años en el régimen, aunque vendan poco. El SRI no dijo cuántos contribuyentes cambiarán.",
+    "La categoría se consulta en SRI en Línea, dentro de los certificados del RUC."
+   ],
+   "significa": "Los negocios populares que suban de categoría empezarán a cobrar IVA. Sus clientes lo verán en la factura.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/sri-cambio-contribuyentes-rimpe-ecuador-impuestos-enero-140468/"
+    ],
+    [
+     "Teleamazonas",
+     "https://www.teleamazonas.com/actualidad/noticias/economia/sri-recategorizara-rimpe-enero-2027-137207/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "r49",
+    "tabla",
+    "salario"
+   ]
+  },
+  {
+   "id": "carros1",
+   "fecha": "29 dic",
+   "titulo": "Los carros a gasolina y diésel pagarán 1% más de matrícula",
+   "bajada": "El dinero irá a un fondo de eficiencia energética. Los eléctricos pierden su exoneración.",
+   "parrafos": [
+    "El 1% se calcula sobre el valor de la matrícula, no sobre el precio del vehículo: USD 2,50 si la matrícula cuesta USD 250. El formulario se habilitará el 8 de enero y habrá que pagarlo antes de matricular.",
+    "La resolución habla de vehículos particulares de combustión interna y no aclara qué pasa con los híbridos.",
+    "Los eléctricos de uso particular volverán a pagar el impuesto a la propiedad en 2027. La Corte Constitucional declaró inconstitucional la norma que los exoneraba."
+   ],
+   "significa": "El monto es pequeño para cada dueño. La señal contradictoria es para el carro eléctrico, que pierde un beneficio el mismo año.",
+   "fuentes": [
+    [
+     "Resolución 46, SRI",
+     "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar?id=f7ffd7ff-eae0-4ead-9471-7cfdd0c99081&nombre=NAC-DGERCGC26-00000046.pdf"
+    ],
+    [
+     "Resolución 48, SRI",
+     "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar?id=c7ce1a55-2a8c-474f-b290-426e8738ae9a&nombre=NAC-DGERCGC26-00000048.pdf"
+    ],
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/carros-pago-adicional-matricula-impuesto-ecuador-sri-140494/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "china",
+    "corea",
+    "gasolina"
+   ]
+  },
+  {
+   "id": "puertos",
+   "fecha": "29 dic",
+   "titulo": "Los puertos crecen y ya miran directo a Asia",
+   "bajada": "Los cinco terminales principales movieron 2,77 millones de contenedores hasta octubre, 5,8% más que hace un año.",
+   "parrafos": [
+    "Puerto Bolívar tuvo el mayor salto, 39,3%. Posorja creció 17,5% y Contecon, 9,9%. Las cifras se miden en unidades equivalentes a un contenedor de 20 pies.",
+    "Posorja tiene desde junio un servicio semanal directo con Asia que tarda unos 21 días. El 8 de diciembre anunció el récord de un millón de contenedores en el año.",
+    "El freno está en Guayaquil. El canal permite 12,5 metros de calado y los buques grandes necesitan 14 o 15. La segunda fase del dragado lleva dos años de retraso y espera permisos municipales."
+   ],
+   "significa": "Más rutas directas abaratan y aceleran el comercio con China y Corea. Sin dragado, la carga nueva tenderá a irse a Posorja.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/puertos-ecuador-aceleran-rutas-asia-carga-comercio-140370/"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Contenedores de enero a octubre de 2026",
+    "filas": [
+     [
+      "Posorja",
+      688404
+     ],
+     [
+      "Contecon",
+      675101
+     ],
+     [
+      "Puerto Bolívar",
+      419789
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "china",
+    "expo",
+    "toque"
+   ]
+  },
+  {
+   "id": "granterra",
+   "fecha": "29 dic",
+   "titulo": "La francesa Maurel & Prom se queda con Gran Tierra en Ecuador",
+   "bajada": "La compra incluye también Colombia y vale unos USD 1.330 millones.",
+   "parrafos": [
+    "La Superintendencia de Competencia Económica autorizó la operación y concluyó que no afecta la competencia. Se trata de cinco bloques en Sucumbíos: Charapa, Chanangue, Perico, Iguana y Espejo.",
+    "Esos campos produjeron unos 7.000 barriles diarios en 2026, 7% de lo que extraen las petroleras privadas en el país.",
+    "Gran Tierra se concentrará en Canadá y Azerbaiyán."
+   ],
+   "significa": "Entra un operador europeo a la Amazonía en un año de crudo caro. Falta ver cuánto invertirá en los campos.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/francesa-maurel-prom-petrolera-gran-tierra-energy-ecuador-petroleo-140481/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "petroleo",
+    "inversion"
+   ]
+  },
+  {
+   "id": "corea",
+   "fecha": "28 dic",
+   "titulo": "Arranca el acuerdo con Corea del Sur",
+   "bajada": "El 80,7% de lo que Ecuador le vende entra desde ahora sin arancel.",
+   "parrafos": [
+    "El banano pagaba 30%. Bajó a 24% el 28 de diciembre, bajará a 18% el 1 de enero y llegará a cero en 2030. El camarón tiene un cupo libre de arancel de 10.000 toneladas al año.",
+    "Del otro lado, medicinas y partes de carros coreanos bajan de inmediato. Los sedanes y SUV compactos pagan 40% y recién llegarán a cero en 2040. Los híbridos de hasta 2.000 cc y los eléctricos ya entran sin arancel.",
+    "Las ventas no petroleras a Corea sumaron USD 207 millones hasta octubre. El Gobierno espera que crezcan 27% en 2027. Seúl también explora producir vacunas y generar energía en Ecuador, sin inversiones confirmadas."
+   ],
+   "significa": "Es un mercado de 51 millones de consumidores, pero parte de los productos nuevos todavía necesita permisos sanitarios.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/aranceles-acuerdo-corea-sur-ecuador-productos-exportaciones-importaciones-140387/"
+    ],
+    [
+     "Primicias, carros",
+     "https://www.primicias.ec/economia/aranceles-carros-coreanos-2027-acuerdo-comercial-seca-ecuador-cosmeticos-importaciones-140443/"
+    ],
+    [
+     "Diligence Diario",
+     "https://www.diligence.ec/p/diligence-diario-29-de-diciembre-3ae"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Arancel del banano en Corea",
+    "filas": [
+     [
+      "Antes",
+      30
+     ],
+     [
+      "28 dic 2026",
+      24
+     ],
+     [
+      "1 ene 2027",
+      18
+     ],
+     [
+      "2030",
+      0
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": "%"
+   },
+   "conecta": [
+    "china",
+    "expo",
+    "carros1"
+   ]
+  },
+  {
+   "id": "china",
+   "fecha": "29 dic",
+   "titulo": "Los carros chinos bajan otro escalón de arancel",
+   "bajada": "El promedio pasa de 25,6% a 23,6% en enero. Más de la mitad de los carros nuevos vendidos es de origen chino.",
+   "parrafos": [
+    "Los autos de hasta 1.500 cc pagarán 29,3% en lugar de 32%, y llegarán a cero en 2038. Las motos de hasta 500 cc bajan dos puntos, a 22%.",
+    "También bajan aires acondicionados, televisores para ensamblar, mochilas, luminarias, juguetes y textiles.",
+    "Hasta noviembre se vendieron 89.077 vehículos nuevos de origen chino, 57,35% del total."
+   ],
+   "significa": "En todo el país el ahorro es de unos USD 35 millones en aranceles. Que llegue al precio final depende de la competencia y del yuan, que se encareció frente al dólar.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/china-aranceles-acuerdo-comercial-ecuador-carros-motos-140477/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "isd",
+    "chips",
+    "corea"
+   ]
+  },
+  {
+   "id": "expo",
+   "fecha": "Datos a octubre",
+   "titulo": "Las exportaciones superan los USD 34.000 millones",
+   "bajada": "Crecen 11,5% en diez meses, con el camarón a la cabeza.",
+   "parrafos": [
+    "El camarón vendió USD 8.242 millones, 18,6% más. El banano sumó USD 3.715 millones, 10,6% más, y las flores USD 892 millones, 4,5% más.",
+    "El aceite crudo de palma se triplicó, de USD 69 millones a USD 212 millones. Sin petróleo ni minas, el valor exportado creció apenas 3%, aunque el volumen subió 9,8%.",
+    "Esa diferencia sugiere que varios productos se vendieron a menor precio."
+   ],
+   "significa": "Camarón y banano concentran 56% de lo que se exporta sin petróleo ni minas. El país vende más, pero sigue dependiendo de pocos productos.",
+   "fuentes": [
+    [
+     "Ministerio de Producción",
+     "https://www.produccion.gob.ec/con-el-gobierno-del-presidente-daniel-noboa-las-exportaciones-ecuatorianas-crecieron-115-entre-enero-y-octubre-de-2026/"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Millones de USD, enero a octubre de 2026",
+    "filas": [
+     [
+      "Camarón",
+      8241.9
+     ],
+     [
+      "Banano",
+      3714.6
+     ],
+     [
+      "Flores",
+      891.7
+     ],
+     [
+      "Aceite de palma",
+      212.3
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "camaron",
+    "puertos",
+    "corea"
+   ]
+  },
+  {
+   "id": "camaron",
+   "fecha": "29 dic",
+   "titulo": "Al camarón se le juntan precio bajo y alimento caro",
+   "bajada": "En Estados Unidos el índice cayó a USD 3,22 la libra, el nivel más bajo desde octubre de 2024.",
+   "parrafos": [
+    "La baja es de 16,2% frente al cierre de 2025. En las fincas ecuatorianas, el calibre 30 se cotiza en USD 3 el kilo o menos.",
+    "El Niño aleja a la anchoveta de la costa peruana y lleva la harina de pescado a máximos en algunas cotizaciones. Es un insumo del balanceado.",
+    "Hay una posible ventaja. Desde el 25 de enero, Estados Unidos hará audiencias sobre aranceles a países con exceso de capacidad. En la lista están India, Vietnam, Indonesia y Tailandia, no Ecuador."
+   ],
+   "significa": "El principal producto no petrolero gana menos por kilo. Si los aranceles llegan, Ecuador sería más competitivo en EE. UU., pero sus rivales empujarían más en China y Europa.",
+   "fuentes": [
+    [
+     "Diligence Diario",
+     "https://www.diligence.ec/p/diligence-diario-29-de-diciembre-3ae"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "expo",
+    "peru",
+    "toque"
+   ]
+  },
+  {
+   "id": "inversion",
+   "fecha": "28 dic",
+   "titulo": "Las inversiones que marcaron 2026",
+   "bajada": "Oro, energía y centros comerciales encabezan la lista del año.",
+   "parrafos": [
+    "El proyecto de oro Cangrejos firmó su contrato de explotación en abril, con una inversión prevista de USD 1.700 millones. Lundin Gold ampliará Fruta del Norte con USD 394 millones.",
+    "En electricidad avanzan tres hidroeléctricas por USD 400 millones y dos parques solares de USD 50 millones cada uno en Santa Elena.",
+    "Grupo Ortiz abrió centros comerciales en Cuenca y Los Chillos por unos USD 230 millones."
+   ],
+   "significa": "La minería gana peso frente al petróleo. Son montos anunciados: se ejecutan a lo largo de varios años.",
+   "fuentes": [
+    [
+     "El Oriente",
+     "https://www.eloriente.com/articulo/mineria-energia-y-logistica-lideran-grandes-inversiones-en-2026/60946"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "granterra",
+    "proy"
+   ]
+  },
+  {
+   "id": "organico",
+   "fecha": "Diciembre",
+   "titulo": "El banano orgánico crece 24% en Europa",
+   "bajada": "Ecuador envió 38 millones de cajas hasta octubre, por USD 562 millones.",
+   "parrafos": [
+    "La proyección para todo 2026 es de 45,8 millones de cajas, 11,3% más que en 2025, según el gremio AEBE.",
+    "Un ejemplo es la hacienda Celia María, en El Oro. Produce 700.000 cajas al año en 330 hectáreas y vende 94% de forma directa, con marca propia. Es la mayor vendedora en Japón desde 2023.",
+    "Espera facturar USD 10 millones este año, frente a USD 8,7 millones en 2025."
+   ],
+   "significa": "Vender con marca y certificación permite escapar de la guerra de precios del banano convencional.",
+   "fuentes": [
+    [
+     "Forbes Ecuador",
+     "https://www.forbes.com.ec/negocios/celia-maria-exporta-700000-cajas-banano-organico-n105324"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "expo",
+    "corea"
+   ]
+  },
+  {
+   "id": "credito",
+   "fecha": "28 dic",
+   "titulo": "Se presta más, pero también se pierde más",
+   "bajada": "La cartera castigada se triplicó desde 2017 y llegó a USD 6.451 millones en septiembre.",
+   "parrafos": [
+    "El sistema financiero prestó USD 4.978 millones en octubre, 20,9% más que un año antes. La morosidad bajó a 4,55% en septiembre, desde un pico de 5,96% en 2024.",
+    "Un estudio de la Red de Instituciones Financieras de Desarrollo advierte que esa mejora se explica en parte por los alivios y por los créditos dados por perdidos, no solo por mejores pagos.",
+    "El consumo es 41% de los préstamos. A 32% de las cooperativas y a 8% de los bancos privados les faltan reservas para cubrir toda su cartera en riesgo."
+   ],
+   "significa": "La morosidad por sí sola no cuenta toda la historia. Conviene mirarla junto con los castigos y las reestructuraciones.",
+   "fuentes": [
+    [
+     "Vistazo",
+     "https://www.vistazo.com/negocios/economia/2026-12-28-credito-ecuador-suben-montos-plazos-morosidad-crece-JL11385873"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Cartera castigada, millones de USD",
+    "filas": [
+     [
+      "2017",
+      2126
+     ],
+     [
+      "Septiembre 2026",
+      6451
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "alivio",
+    "proy",
+    "maiz"
+   ]
+  },
+  {
+   "id": "wall",
+   "fecha": "29 dic",
+   "titulo": "Wall Street cierra a la baja por los chips",
+   "bajada": "El Nasdaq perdió 0,61% y el bono a diez años rinde 5,06%.",
+   "parrafos": [
+    "El S&P 500 bajó 0,34%, a 7.393 puntos, y el Dow Jones 0,05%. Micron cayó cerca de 4,7% por temor a una respuesta de China a la ley de chips.",
+    "Alphabet perdió alrededor de 1,6% tras revelar que un pirata informático copió código de dos de sus modelos de inteligencia artificial. La empresa dijo que no hubo datos de clientes afectados.",
+    "El mercado da entre 82% y 85% de probabilidad a otra alza de tasas de la Reserva Federal en enero."
+   ],
+   "significa": "Ecuador usa el dólar y no decide su tasa. Cuando el bono de EE. UU. rinde más, se encarece la deuda externa del Estado, de los bancos y de las empresas.",
+   "fuentes": [
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    ],
+    [
+     "El Tiempo Latino",
+     "https://eltiempolatino.com/2026/12/29/mercados/nasdaq-cede-0-61-por-los-chips-y-el-hackeo-a-alphabet-s-p-500-baja-0-34-y-dow-jones-apenas-0-05/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "chips",
+    "fmi",
+    "credito"
+   ]
+  },
+  {
+   "id": "petroleo",
+   "fecha": "29 dic",
+   "titulo": "El petróleo baja pese a los ataques en Ormuz",
+   "bajada": "El WTI cerró en USD 78,93 y el Brent en USD 89,37.",
+   "parrafos": [
+    "El WTI perdió 1,2% y el Brent 0,87%, en un mercado con poco movimiento por las fiestas.",
+    "Entre domingo y lunes hubo cuatro ataques contra petroleros en el estrecho de Ormuz. Estados Unidos e Irán siguen sin negociar: Teherán exige primero el fin de las sanciones y del bloqueo naval.",
+    "El ataque estadounidense a Cuba no cambió la oferta ni la demanda, según analistas."
+   ],
+   "significa": "El WTI está unos USD 20 por encima de hace un año. Eso ayuda a los ingresos del Estado y encarece los combustibles que el país importa.",
+   "fuentes": [
+    [
+     "Unitel, con AFP",
+     "https://unitel.bo/noticias/agencias/cae-el-precio-del-petroleo-pese-a-persistencia-de-tensiones-en-oriente-medio-OP25804659"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "gasolina",
+    "granterra",
+    "cuba"
+   ]
+  },
+  {
+   "id": "cuba",
+   "fecha": "29 dic",
+   "titulo": "Trump defiende el ataque a Cuba ante sus aliados de la región",
+   "bajada": "Ecuador asistió a la reunión de Florida con su canciller. Noboa se quedó por la emergencia.",
+   "parrafos": [
+    "Estados Unidos bombardeó el lunes una base naval en el puerto de La Habana. Trump dijo que allí había armas que podían llegar a carteles y que mantiene abiertas todas las opciones. Son afirmaciones suyas, sin verificación independiente en la nota.",
+    "Habló en la reunión del Escudo de las Américas, una coalición creada en marzo contra los carteles, la migración irregular y la influencia de China y Rusia. Fueron invitados 14 países.",
+    "El canciller Roberto Kury buscó inversión y ayuda para enfrentar El Niño. No se informaron acuerdos firmados. La próxima cumbre será el 27 y 28 de enero en Medellín."
+   ],
+   "significa": "El golpe a los mercados fue leve: cayeron cruceros y aerolíneas y subieron las empresas de defensa. Para Ecuador, el punto delicado es que China es uno de sus grandes socios comerciales.",
+   "fuentes": [
+    [
+     "La República",
+     "https://www.larepublica.ec/blog/2026/12/29/trump-inicia-reunion-del-escudo-de-las-americas-marcada-por-la-crisis-con-cuba/"
+    ],
+    [
+     "La República, Kury",
+     "https://www.larepublica.ec/blog/2026/12/29/canciller-roberto-kury-represento-a-ecuador-en-la-cumbre-del-escudo-de-las-americas-en-florida/"
+    ],
+    [
+     "Cambio",
+     "https://cambiocolombia.com/economia/articulo/2026/12/ataque-estados-unidos-cuba-reaccion-mercados-bolsas-dolar"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "petroleo",
+    "chips"
+   ]
+  },
+  {
+   "id": "chips",
+   "fecha": "28 dic",
+   "titulo": "La ley de chips pone a prueba la tregua entre EE. UU. y China",
+   "bajada": "Entra en vigor el 1 de enero sin la firma de Trump. Pekín evalúa limitar las tierras raras.",
+   "parrafos": [
+    "El Congreso aprobó por unanimidad mayores controles a la exportación de semiconductores avanzados. Trump no la vetará ni la firmará.",
+    "China controla más de 90% del refinado de tierras raras, necesarias para motores, celulares y equipos militares. Prometió contramedidas, sin detallarlas.",
+    "El 23 de diciembre ambos países habían extendido su tregua comercial hasta el 10 de julio. El lunes, la bolsa de Corea cayó 2% y la fabricante china SMIC, 5,6%."
+   ],
+   "significa": "Si China restringe esos minerales, los electrónicos y los vehículos podrían encarecerse o demorar. Ecuador lo sentiría en sus importaciones.",
+   "fuentes": [
+    [
+     "Fortune",
+     "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
+    ],
+    [
+     "Investing",
+     "https://es.investing.com/news/stock-market-news/las-acciones-de-tierras-raras-chinas-suben-ante-el-riesgo-de-represalias-por-las-restricciones-de-chips-de-eeuu-3974484"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "china",
+    "wall"
+   ]
+  },
+  {
+   "id": "colombia",
+   "fecha": "29 dic",
+   "titulo": "Colombia sube 10,1% el salario mínimo con la inflación en 6,6%",
+   "bajada": "El Banco de la República cerró el año con la tasa en 12,50%.",
+   "parrafos": [
+    "El mínimo pasará a 1.927.746 pesos, más un auxilio de transporte de 294.254. El Gobierno, los empresarios y los sindicatos lo acordaron el 15 de diciembre.",
+    "Los bancos calculan que sumará entre 0,28 y 0,43 puntos a la inflación de 2027. La meta es 3%.",
+    "El Congreso aprobó además una ley económica con cambios en renta e IVA, que espera la firma presidencial. Gobierno y gremios también acordaron una ruta para abaratar el arroz."
+   ],
+   "significa": "Producir en Colombia se encarece y el peso está más fuerte que hace un año: favorece a quien vende desde Ecuador. El arroz es la excepción por vigilar, porque casi todo lo que Ecuador exporta va a ese país.",
+   "fuentes": [
+    [
+     "Cambio",
+     "https://cambiocolombia.com/economia/articulo/2026/12/la-otra-cara-del-salario-minimo-expertos-coinciden-en-que-el-aumento-del-101-presionara-la-inflacion"
+    ],
+    [
+     "Portafolio",
+     "https://www.portafolio.co/economia/gobierno/el-2026-cierra-con-alza-de-10-1-en-el-salario-tasa-al-12-5-del-banco-de-la-republica-y-tributaria-aprobada-508765"
+    ],
+    [
+     "Diligence Diario",
+     "https://www.diligence.ec/p/diligence-diario-29-de-diciembre-3ae"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "salario",
+    "expo"
+   ]
+  },
+  {
+   "id": "peru",
+   "fecha": "18 dic",
+   "titulo": "Perú cerraría el año con la inflación más alta desde 2022",
+   "bajada": "El Niño empuja los precios a 6,8% y resta 1,1 puntos al crecimiento.",
+   "parrafos": [
+    "El Banco Central de Reserva prevé que la economía crezca 3% en 2026 y otro 3% en 2027. La tasa de referencia está en 4,50%.",
+    "Aun así, el país vive un auge exportador, con superávit comercial, gracias al cobre y al oro.",
+    "El banco espera un El Niño de intensidad extraordinaria hasta febrero y fuerte hasta mayo."
+   ],
+   "significa": "Perú muestra lo que El Niño puede hacer con los precios de los alimentos. Ecuador parte de una inflación mucho menor, 2,0%, pero enfrenta el mismo clima.",
+   "fuentes": [
+    [
+     "Infobae",
+     "https://www.infobae.com/peru/2026/12/18/no-tenemos-precedentes-en-200-anos-bcrp-ubica-en-68-la-inflacion-de-peru-para-2026-por-el-nino/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "nino",
+    "maiz"
+   ]
+  },
+  {
+   "id": "isd",
+   "fecha": "17 dic",
+   "titulo": "Importar insumos y medicinas ya paga 5% de ISD",
+   "bajada": "Se agotó el cupo de las tarifas reducidas de 2,5% y 0%. Podrían volver en 2027, pero nada lo asegura.",
+   "parrafos": [
+    "Desde el 17 de diciembre, los pagos al exterior por bienes del sector productivo pasan de 2,5% a 5%. Los del sector farmacéutico pasan de 0% a 5%.",
+    "El Ministerio de Desarrollo Económico y Productivo derogó la lista de subpartidas beneficiadas porque se llenó el techo fiscal de 2026: un cupo de USD 250 millones, usado en 97%.",
+    "El beneficio regresaría solo si el Gobierno asigna un nuevo cupo y emite otro acuerdo con la lista de productos."
+   ],
+   "significa": "Por cada USD 10.000 pagados afuera, el impuesto es de USD 500. Antes eran USD 250, o nada en el caso farmacéutico.",
+   "fuentes": [
+    [
+     "Corral Rosales, Registro Oficial 430, Sexto Suplemento",
+     "https://corralrosales.com/finalizacion-de-la-tarifa-diferenciada-de-isd/"
+    ],
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/productos-importados-tarifa-reducida-isd-ecuador-139680/"
+    ]
+   ],
+   "grafico": {
+    "titulo": "ISD por cada USD 10.000 pagados al exterior",
+    "filas": [
+     [
+      "Farmacéutico, antes",
+      0
+     ],
+     [
+      "Productivo, antes",
+      250
+     ],
+     [
+      "Todos, ahora",
+      500
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "china",
+    "r49",
+    "proy"
+   ]
+  },
+  {
+   "id": "alivio",
+   "fecha": "29 dic",
+   "titulo": "Los décimos pagarían aportes al IESS desde enero",
+   "bajada": "La ley está aprobada, pero no publicada. Un tributarista espera que salga el 31 de diciembre.",
+   "parrafos": [
+    "El trabajador privado aportaría 9,45% de cada décimo y el empleador, 11,15%. Sobre un décimo de USD 500, el trabajador recibiría USD 452,75 y la empresa pondría USD 55,75 adicionales.",
+    "La ley también daría alivio a los afectados por El Niño. Incluye plazos tributarios hasta el 30 de julio de 2027, aportes al IESS hasta en 12 cuotas y cobros coactivos suspendidos por 90 días hábiles.",
+    "Añade tres meses de respiro en créditos, ampliables a otros tres. Varias medidas exigen condiciones que habrá que leer en el texto publicado."
+   ],
+   "significa": "Es un costo permanente de nómina: USD 111,50 al año por cada trabajador que gana el básico, sumando los dos décimos. El alivio, en cambio, es temporal.",
+   "fuentes": [
+    [
+     "El Comercio",
+     "https://www.elcomercio.com/actualidad/negocios/ley-de-alivio-financiero-con-descuentos-a-decimos-cuando-entra-en-vigor/"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Un décimo de USD 500, si la ley se publica",
+    "filas": [
+     [
+      "Recibe el trabajador",
+      452.75
+     ],
+     [
+      "Su aporte al IESS",
+      47.25
+     ],
+     [
+      "Aporte de la empresa",
+      55.75
+     ]
+    ],
+    "decimales": 2,
+    "sufijo": ""
+   },
+   "conecta": [
+    "iess",
+    "salario",
+    "nino"
+   ]
+  },
+  {
+   "id": "tabla",
+   "fecha": "21 dic",
+   "titulo": "La tabla de renta 2027 sube con la inflación",
+   "bajada": "Las personas naturales no pagan hasta USD 12.452 de base imponible.",
+   "parrafos": [
+    "La tarifa máxima sigue en 37% y se aplica desde USD 112.157. En herencias y donaciones, la fracción sin impuesto llega a USD 80.099.",
+    "Una persona con USD 30.000 de base imponible pagaría USD 1.856 en el año, antes de la rebaja por gastos personales.",
+    "La tabla rige para lo que se gane desde el 1 de enero de 2027. La renta de 2026, que se declara en marzo, usa la tabla anterior."
+   ],
+   "significa": "Es un ajuste automático, no una rebaja: evita que un aumento de sueldo igual a la inflación termine pagando más impuesto.",
+   "fuentes": [
+    [
+     "Resolución 45, SRI",
+     "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar?id=8a5637b5-600b-414e-a1f7-bd3114eb7bb8&nombre=NAC-DGERCGC26-00000045.pdf"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "salario",
+    "rimpe"
+   ]
+  },
+  {
+   "id": "ice",
+   "fecha": "21 dic",
+   "titulo": "Cerveza y licores suben 2% de ICE; gaseosas y cigarrillos no",
+   "bajada": "Las tarifas de 2027 se ajustaron con la inflación de noviembre.",
+   "parrafos": [
+    "La cerveza industrial pasa de USD 13,62 a USD 13,89 por litro de alcohol puro. Los licores suben de USD 10,41 a USD 10,62 y la cerveza artesanal, de USD 1,56 a USD 1,59.",
+    "Las bebidas azucaradas se quedan en USD 0,18 por cada 100 gramos de azúcar añadida, los cigarrillos en USD 0,16 por unidad y las fundas plásticas en USD 0,08.",
+    "El precio de fábrica usado como referencia para bebidas alcohólicas sube a USD 4,81 por litro. Para productores pequeños es USD 9,62."
+   ],
+   "significa": "La tarifa se mide por litro de alcohol puro. En una botella de cerveza el cambio es de fracciones de centavo.",
+   "fuentes": [
+    [
+     "Resolución 43, SRI",
+     "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar?id=5da2c6fc-bb5b-4d28-952a-a7e684c22f74&nombre=NAC-DGERCGC26-00000043.pdf"
+    ],
+    [
+     "NMS, comparación con 2026",
+     "https://nmslaw.com.ec/blog/2026/12/28/resoluciones-sri-ice-ecuador-2027/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "tabla",
+    "r49"
+   ]
+  },
+  {
+   "id": "transporte",
+   "fecha": "Vence 31 dic",
+   "titulo": "El transporte comercial estrena reglas en enero",
+   "bajada": "Mañana y pasado son los últimos días para actualizar el RUC y poner la placa en la factura.",
+   "parrafos": [
+    "El plazo termina el 31 de diciembre para carga, transporte escolar, institucional, turístico y mixto. Los taxis no están incluidos. Si alguien no actualiza el RUC, el SRI lo hará de oficio desde el 1 de enero.",
+    "También cambian las retenciones. La operadora retendrá 1% a sus socios. El cliente retendrá 0% si el servicio se hizo con vehículos de los socios y 1% si fue con unidades propias de la operadora.",
+    "El mismo día vence el registro del Plan de Igualdad para empresas con 50 o más trabajadores. Después, el Ministerio empezará el control y las sanciones."
+   ],
+   "significa": "No solo toca a los transportistas. Toda empresa que contrata carga tendrá que saber de quién es el vehículo para retener bien.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/sri-plazo-transporte-comercial-ruc-facturacion-diciembre-resolucion-129355/"
+    ],
+    [
+     "UQA, Plan de Igualdad",
+     "https://uqa.com.ec/el-ministerio-del-trabajo-extiende-el-plazo-para-el-registro-de-los-planes-de-igualdad-hasta-el-31-de-diciembre-de-2026-mediante-acuerdo-ministerial-nro-mdt-2025-184/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "gasolina",
+    "r49",
+    "toque"
+   ]
+  }
+ ],
+ "breves": [
+  [
+   "Quito descuenta 10% del predial urbano a quien pague entre el 1 y el 15 de enero.",
+   "Vistazo",
+   "https://www.vistazo.com/actualidad/2026-12-29-impuestos-prediales-2027-tarifas-descuento-pagos-quito-AL11388495"
+  ],
+  [
+   "GIA-Holdings, del grupo de Seguros del Pichincha, recibió permiso para comprar el resto de AIG Metropolitana.",
+   "Forbes Ecuador, 21 dic",
+   "https://www.forbes.com.ec/negocios/gia-holdings-adquiere-control-aig-metropolitana-ambas-suman-us-3204-millones-ingresos-n105013"
+  ],
+  [
+   "Celec recuperó 227 megavatios de generación entre enero y noviembre, 92% de su meta anual.",
+   "Rumbo Minero, 10 dic",
+   "https://www.rumbominero.com/peru/noticias/noticias-energia/ecuador-recupera-mas-de-227-mw-de-generacion-electrica-en-ocho-centrales-del-pais/"
+  ],
+  [
+   "Chubb compra la principal aseguradora privada de Centroamérica por USD 1.200 millones.",
+   "Bloomberg Línea, 28 dic",
+   "https://www.bloomberglinea.com/2026/12/28/chubb-adquiere-la-principal-aseguradora-privada-de-centroamerica-por-us1200-millones/"
+  ],
+  [
+   "Carlos Javier Cortez es el nuevo gobernador de Esmeraldas, en plena emergencia.",
+   "La República",
+   "https://www.larepublica.ec/blog/2026/12/29/noboa-designa-a-carlos-javier-cortez-como-nuevo-gobernador-de-esmeraldas-en-medio-del-nino/"
+  ]
+ ],
+ "mercados": {
+  "resumen": "El petróleo WTI cerró en USD 78,93 y el Brent en USD 89,37. El riesgo país está en 542 puntos, según el dato del 24 de diciembre. El euro vale USD 1,0677 y un dólar equivale a 3.406,91 pesos colombianos. La inflación anual de Ecuador fue de 2,0% en noviembre.",
+  "tablas": [
+   {
+    "titulo": "El país",
+    "cabecera": [
+     "",
+     "Último",
+     "Hace un año"
+    ],
+    "filas": [
+     [
+      "Inflación anual, nov.",
+      "2,00%",
+      "1,91% en dic. 2025"
+     ],
+     [
+      "PIB, tercer trimestre",
+      "5,3%",
+      ""
+     ],
+     [
+      "PIB de 2026, millones de USD",
+      "136.017",
+      "130.321"
+     ],
+     [
+      "Empleo adecuado, nov.",
+      "41,3%",
+      "36,3%"
+     ],
+     [
+      "Desempleo, nov.",
+      "2,8%",
+      "3,3%"
+     ],
+     [
+      "Riesgo país, 24 dic.",
+      "542",
+      "unos 498"
+     ],
+     [
+      "Reservas, millones de USD",
+      "11.602",
+      ""
+     ],
+     [
+      "Tasa pymes, dic.",
+      "8,52%",
+      ""
+     ],
+     [
+      "Tasa consumo, dic.",
+      "15,74%",
+      ""
+     ]
+    ],
+    "nota": ""
+   },
+   {
+    "titulo": "Mercados y monedas",
+    "cabecera": [
+     "",
+     "Último",
+     "Hace un año"
+    ],
+    "filas": [
+     [
+      "Petróleo WTI, USD",
+      "78,93",
+      "unos 58"
+     ],
+     [
+      "Petróleo Brent, USD",
+      "89,37",
+      ""
+     ],
+     [
+      "S&P 500, puntos",
+      "7.393",
+      ""
+     ],
+     [
+      "Nasdaq, puntos",
+      "24.936",
+      ""
+     ],
+     [
+      "Bono EE. UU. a 10 años",
+      "5,06%",
+      ""
+     ],
+     [
+      "Oro, USD la onza",
+      "unos 3.590",
+      "unos 4.340"
+     ],
+     [
+      "Euro, USD",
+      "1,0677",
+      "unos 1,175"
+     ],
+     [
+      "Yuan por dólar",
+      "6,674",
+      "unos 6,99"
+     ],
+     [
+      "Peso colombiano por dólar",
+      "3.406,91",
+      "unos 3.740"
+     ],
+     [
+      "Sol peruano por dólar",
+      "3,497",
+      ""
+     ],
+     [
+      "Tasa de la Reserva Federal",
+      "4,00% a 4,25%",
+      "3,50% a 3,75%"
+     ]
+    ],
+    "nota": ""
+   },
+   {
+    "titulo": "Ecuador y sus vecinos",
+    "cabecera": [
+     "",
+     "Crece",
+     "Inflación",
+     "Riesgo",
+     "PIB por persona"
+    ],
+    "resalta": "Ecuador",
+    "filas": [
+     [
+      "Ecuador",
+      "2,6%",
+      "2,0%",
+      "602",
+      "7.575"
+     ],
+     [
+      "Perú",
+      "3,0%",
+      "6,27%",
+      "131",
+      "11.498"
+     ],
+     [
+      "Colombia",
+      "2,1%",
+      "6,62%",
+      "249",
+      "10.726"
+     ],
+     [
+      "Chile",
+      "-0,5%",
+      "4,8%",
+      "110",
+      "19.961"
+     ],
+     [
+      "Brasil",
+      "2,0%",
+      "4,82%",
+      "188",
+      "12.397"
+     ],
+     [
+      "México",
+      "1,9%",
+      "3,88%",
+      "237",
+      "16.191"
+     ]
+    ],
+    "nota": "Crecimiento de 2026: proyección de la CEPAL, diciembre. Inflación anual a noviembre. Riesgo país al cierre de noviembre; el de Ecuador está ahora en 542. PIB por persona en USD: Fondo Monetario."
+   }
+  ],
+  "series": [
+   {
+    "titulo": "Inflación anual de Ecuador",
+    "grafico": {
+     "titulo": "En porcentaje",
+     "filas": [
+      [
+       "2021",
+       1.94
+      ],
+      [
+       "2022",
+       3.74
+      ],
+      [
+       "2023",
+       1.35
+      ],
+      [
+       "2024",
+       0.53
+      ],
+      [
+       "2025",
+       1.91
+      ],
+      [
+       "2026, nov.",
+       2
+      ]
+     ],
+     "decimales": 2,
+     "sufijo": "%"
+    },
+    "nota": "A diciembre de cada año; 2026 es a noviembre. Banco Central e INEC."
+   }
+  ],
+  "recordar": {
+   "titulo": "Para recordar hoy: riesgo país, 542",
+   "texto": "Son 5,42 puntos porcentuales que Ecuador pagaría por encima de los bonos de Estados Unidos si pidiera prestado. Al cierre de noviembre estaba en 602: bajó 60 puntos. Cuando baja, el Estado puede endeudarse más barato, aunque el crédito local no baja de inmediato.",
+   "repaso": ""
+  }
+ },
+ "audio": {
+  "archivo": "audio/2026-12-29.mp3",
+  "segundos": 1878,
+  "partes": {
+   "ini": [
+    0.2,
+    6.6
+   ],
+   "r49": [
+    7.5,
+    59.52
+   ],
+   "alivio": [
+    60.42,
+    121.21
+   ],
+   "isd": [
+    122.11,
+    178.35
+   ],
+   "credito": [
+    179.25,
+    238.39
+   ],
+   "nino": [
+    239.29,
+    342.37
+   ],
+   "ana": [
+    343.27,
+    392.88
+   ],
+   "rimpe": [
+    393.78,
+    434.9
+   ],
+   "transporte": [
+    435.8,
+    488.99
+   ],
+   "tabla": [
+    489.89,
+    538.92
+   ],
+   "ice": [
+    539.82,
+    598.19
+   ],
+   "carros1": [
+    599.09,
+    648.51
+   ],
+   "camaron": [
+    649.41,
+    705.01
+   ],
+   "puertos": [
+    705.91,
+    763.73
+   ],
+   "china": [
+    764.63,
+    819.12
+   ],
+   "corea": [
+    820.02,
+    882.17
+   ],
+   "granterra": [
+    883.07,
+    922.82
+   ],
+   "inversion": [
+    923.72,
+    967.38
+   ],
+   "organico": [
+    968.28,
+    1016.3
+   ],
+   "fmi": [
+    1017.2,
+    1093.95
+   ],
+   "maiz": [
+    1094.85,
+    1148.96
+   ],
+   "proy": [
+    1149.86,
+    1205.42
+   ],
+   "salario": [
+    1206.32,
+    1269.13
+   ],
+   "iess": [
+    1270.03,
+    1326.06
+   ],
+   "expo": [
+    1326.96,
+    1380.74
+   ],
+   "petroleo": [
+    1381.64,
+    1426.04
+   ],
+   "wall": [
+    1426.94,
+    1482.03
+   ],
+   "chips": [
+    1482.93,
+    1533.22
+   ],
+   "cuba": [
+    1534.12,
+    1590.94
+   ],
+   "colombia": [
+    1591.84,
+    1650.58
+   ],
+   "peru": [
+    1651.48,
+    1695.58
+   ],
+   "gasolina": [
+    1696.48,
+    1765.5
+   ],
+   "toque": [
+    1766.4,
+    1811.66
+   ],
+   "bre": [
+    1812.56,
+    1844.27
+   ],
+   "mer": [
+    1845.17,
+    1871.81
+   ],
+   "fin": [
+    1872.71,
+    1878.09
+   ]
+  }
+ }
+}

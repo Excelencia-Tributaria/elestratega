@@ -1,0 +1,1131 @@
+{
+ "fecha": "2026-12-30",
+ "fechaTexto": "Miércoles 30 de diciembre de 2026",
+ "numero": 2,
+ "actualizacion": null,
+ "portada": {
+  "principal": "plazos",
+  "laterales": [
+   "firma",
+   "camaron",
+   "nomina",
+   "reservas"
+  ],
+  "cuadro": [
+   [
+    "Flete con vehículo de un socio",
+    "Desde el 1 de enero el cliente retiene 0%. La operadora retiene 1% a su socio."
+   ],
+   [
+    "Flete con vehículo de la operadora",
+    "El cliente retiene 1%: USD 10 por cada USD 1.000."
+   ]
+  ]
+ },
+ "agenda": [
+  [
+   "30 dic",
+   "Actas de la Reserva Federal, a las 14:00, y primer día de la regla europea contra la deforestación"
+  ],
+  [
+   "31 dic",
+   "Vencen el RUC y la placa del transporte comercial, el Plan de Igualdad y la descarga del facturador del SRI"
+  ],
+  [
+   "1 ene",
+   "Salario básico de USD 500, cambio de categorías del RIMPE y nuevas retenciones al transporte"
+  ],
+  [
+   "4 ene",
+   "Empieza la nueva regla de pago de la renta. Toque de queda anunciado en seis provincias"
+  ],
+  [
+   "8 ene",
+   "Se habilita el formulario del 1% de la matrícula"
+  ],
+  [
+   "12 ene",
+   "Nuevo precio de los combustibles"
+  ]
+ ],
+ "analisis": {
+  "titulo": "Vender más ya no alcanza para ganar más",
+  "parrafos": [
+   "China compró 40% más camarón ecuatoriano en noviembre y pagó menos por kilo. El cacao cerraría el año con más producción y unos USD 1.300 millones menos de ventas, según su gremio. Son datos y una estimación de sectores distintos, pero cuentan lo mismo: el volumen sube y el precio no acompaña.",
+   "Del otro lado, los costos se fijan por decreto y no bajan con el precio internacional. Cada trabajador que gana el básico costará al menos USD 24,51 más al mes desde enero, y USD 33,80 si se publica la ley de los décimos. Las tarifas de peaje se revisarán. Y si la Reserva Federal aumenta la tasa en enero, el crédito externo también. El canal es el margen, es decir, lo que queda de cada venta después de pagarla.",
+   "Nuestra lectura es que el primer trimestre mostrará ventas que crecen y ganancias que se estancan, sobre todo en agroexportación, transporte y comercio con mucha mano de obra. Es una interpretación, no una proyección oficial. La cambiarían dos cosas: que el camarón se recupere en China por encima de USD 5,50 el kilo, cerca de su nivel de hace un año, o que la baja del petróleo llegue a los combustibles del 12 de enero.",
+   "La decisión es incómoda porque va contra la costumbre: antes de aceptar más pedidos, saber cuánto deja cada uno con los costos de enero. Hay ventas que conviene perder."
+  ]
+ },
+ "secciones": {
+  "Impuestos": [
+   "plazos",
+   "facturador",
+   "decimos",
+   "enero"
+  ],
+  "Empresas": [
+   "firma",
+   "nomina",
+   "camaron",
+   "eudr",
+   "sercop",
+   "frenos"
+  ],
+  "Economía": [
+   "reservas",
+   "bolsa",
+   "mora",
+   "pagos"
+  ],
+  "Mundo": [
+   "fed",
+   "crudo"
+  ],
+  "País": [
+   "vial"
+  ]
+ },
+ "notas": [
+  {
+   "id": "plazos",
+   "fecha": "30 dic",
+   "titulo": "Mañana vencen tres plazos que tocan al transporte, a la nómina y a la factura",
+   "bajada": "El 31 de diciembre terminan la actualización del RUC del transporte comercial, el registro del Plan de Igualdad y la descarga del facturador instalable del SRI.",
+   "parrafos": [
+    "El primero es del transporte comercial: carga, escolar, institucional, turístico y mixto, sin los taxis. Hasta mañana hay que actualizar la actividad en el RUC, que es el registro de contribuyentes, y poner la placa del vehículo en el comprobante electrónico. Desde el 1 de enero el SRI cambiará de oficio la actividad de quienes no lo hayan hecho.",
+    "Ese mismo día cambian las retenciones, que son la parte del pago que el cliente descuenta y entrega al SRI. La operadora retendrá 1% a sus socios. El cliente no retendrá nada si el servicio se hizo con vehículos de los socios y retendrá 1% si el vehículo es de la operadora.",
+    "El segundo plazo es laboral. Las empresas privadas con 50 o más trabajadores deben registrar su Plan de Igualdad en el Sistema Único de Trabajo. Es el documento con las medidas para que mujeres y hombres tengan las mismas condiciones. Quien ya lo registró en papel y conserva la constancia del Ministerio no debe repetirlo, salvo la excepción del artículo 9 del Acuerdo MDT-2024-013.",
+    "El tercero es la descarga gratuita del facturador que se instala en la computadora. El SRI lo reemplaza por una versión que funciona en internet."
+   ],
+   "significa": "No todos son del mismo tamaño. El del transporte alcanza también a quien contrata carga, porque decide cuánto retiene: en un flete de USD 1.000 con vehículo propio de la operadora son USD 10, y con vehículo de un socio, cero. El del Plan de Igualdad no toca a empresas de menos de 50 trabajadores. Vencido el plazo, el Ministerio podrá controlar y sancionar la omisión, según la firma que resume el acuerdo; no indica el monto.",
+   "fuentes": [
+    [
+     "Primicias, transporte",
+     "https://www.primicias.ec/economia/sri-plazo-transporte-comercial-ruc-facturacion-diciembre-resolucion-129355/"
+    ],
+    [
+     "UQA, Acuerdo MDT-2025-184",
+     "https://uqa.com.ec/el-ministerio-del-trabajo-extiende-el-plazo-para-el-registro-de-los-planes-de-igualdad-hasta-el-31-de-diciembre-de-2026-mediante-acuerdo-ministerial-nro-mdt-2025-184/"
+    ],
+    [
+     "SRI, facturación electrónica",
+     "https://www.sri.gob.ec/en/facturacion-electronica"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "facturador",
+    "firma",
+    "enero"
+   ]
+  },
+  {
+   "id": "facturador",
+   "fecha": "30 dic",
+   "titulo": "El facturador instalable del SRI se despide y deja una duda abierta",
+   "bajada": "Hasta mañana se puede descargar. Lo que se acaba es la descarga del programa, no la factura electrónica.",
+   "parrafos": [
+    "El programa gratuito que se instala en la computadora estará disponible hasta el 31 de diciembre. Lo sustituye el Facturador SRI, que se abre en el navegador, no se instala y emite facturas, notas de crédito, notas de débito, guías de remisión y comprobantes de retención.",
+    "La versión en línea pide internet, autorización para emitir en producción y un certificado de firma electrónica en archivo que esté vigente. No pueden usarla los grandes contribuyentes. Según una guía especializada, tampoco tiene ambiente de pruebas: todo lo que se emite vale de inmediato.",
+    "El aviso del SRI no dice si las copias ya instaladas seguirán funcionando. Tampoco dice que vayan a dejar de hacerlo. La versión instalable guarda la información en la propia computadora."
+   ],
+   "significa": "Toca a negocios pequeños y profesionales que facturan con la herramienta gratuita. Quien usa un sistema contratado no cambia nada por este plazo. El costo del reemplazo oficial es cero, pero exige firma vigente y conexión permanente. Conviene respaldar el archivo histórico: los comprobantes deben conservarse siete años, según las preguntas frecuentes del SRI citadas en esa guía.",
+   "fuentes": [
+    [
+     "SRI, facturación electrónica",
+     "https://www.sri.gob.ec/en/facturacion-electronica"
+    ],
+    [
+     "SRI, Facturador en línea",
+     "https://www.sri.gob.ec/facturador-sri"
+    ],
+    [
+     "Advise, guía",
+     "https://advise.ec/guias/facturador-gratuito-sri-2027/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "plazos",
+    "firma"
+   ]
+  },
+  {
+   "id": "decimos",
+   "fecha": "30 dic",
+   "titulo": "Los décimos con aporte al IESS siguen sin publicarse, a dos días de la fecha prevista",
+   "bajada": "La novedad es el detalle: también alcanza al sector público y a quien cobra los décimos cada mes.",
+   "parrafos": [
+    "La Ley de Alivio Financiero está aprobada por la Asamblea, pero no aparece en las ediciones del Registro Oficial revisadas hasta el 29 de diciembre. El Universo informa que se prevé publicarla antes de fin de año y que regiría desde el 1 de enero. Mientras no se publique, no obliga.",
+    "Ya se conoce cómo se repartiría el 20,60% de aporte. En la empresa privada, el trabajador pone 9,45% y el empleador 11,15%. En el sector público, 11,45% y 9,15%. Aplica a los décimos acumulados y a los mensualizados. Los afiliados voluntarios quedan fuera.",
+    "Con un sueldo de USD 700, al trabajador privado se le descontarían USD 66,15 del décimo tercero y USD 47,25 del décimo cuarto. Si los cobra cada mes, son USD 5,51 y USD 3,94. La forma de calcular la pensión no cambia: la propuesta de sumar los décimos a esa base se eliminó en la comisión."
+   ],
+   "significa": "Para la empresa, ese trabajador de USD 700 costaría USD 133,80 más al año: 11,15% de USD 1.200, que es la suma de sus dos décimos. Quien mensualiza lo sentiría desde el rol de enero; quien acumula, al pagar cada décimo. El trabajador aporta más y su pensión no se calcula distinto: ahí estará la discusión.",
+   "fuentes": [
+    [
+     "El Universo",
+     "https://www.eluniverso.com/economia/finanzas-personales/aportes-al-iess-sobre-decimos-asi-se-aplicaran-para-los-trabajadores-que-mensualizan-o-acumulan-nota/"
+    ],
+    [
+     "Extra, plazos de las leyes aprobadas",
+     "https://www.extra.ec/noticia/ecuador/asamblea-nacional-entra-receso-pasara-leyes-aprobadas-diciembre-172089.html"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Aporte anual sobre los dos décimos, sueldo de USD 700",
+    "filas": [
+     [
+      "Trabajador privado",
+      113.4
+     ],
+     [
+      "Empresa privada",
+      133.8
+     ],
+     [
+      "Trabajador público",
+      137.4
+     ],
+     [
+      "Entidad pública",
+      109.8
+     ]
+    ],
+    "decimales": 2,
+    "sufijo": ""
+   },
+   "conecta": [
+    "nomina",
+    "enero"
+   ]
+  },
+  {
+   "id": "enero",
+   "fecha": "30 dic",
+   "titulo": "Doce días de enero concentran cinco cambios de impuestos y costos",
+   "bajada": "Entre el 1 y el 12 cambian el salario, el RIMPE, el pago de la renta, la matrícula y los combustibles.",
+   "parrafos": [
+    "El 1 de enero sube el salario básico a USD 500 y el SRI mueve de categoría a los contribuyentes del RIMPE, el régimen simplificado para negocios pequeños. Pasan al régimen general quienes superaron USD 300.000 de ingresos en 2026 y los emprendedores que cumplieron tres años dentro.",
+    "Desde el 4 de enero, una declaración de renta con hasta un salario básico por pagar, USD 500, se debe cancelar completa. Si no, se tiene por no presentada. Lo que supere ese monto queda fuera de la regla.",
+    "El 8 de enero se habilita el formulario de la contribución de 1% sobre el valor de la matrícula para carros particulares a gasolina o diésel. El 12 cambian los combustibles, que pueden subir hasta 5% o bajar hasta 10%.",
+    "Con la Extra en USD 3,08 por galón, el rango posible va de USD 2,77 a USD 3,23. Es un cálculo del límite, no un pronóstico."
+   ],
+   "significa": "La decisión de esta semana es de caja: tener separado lo que se paga en enero antes de comprometerlo en inventario. Quien salió del RIMPE debe revisar su certificado del RUC antes de emitir la primera factura del año, porque cambian el IVA que cobra y las declaraciones que presenta.",
+   "fuentes": [
+    [
+     "Resolución 49, Registro Oficial",
+     "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMWNmNTQ1MDctNDc1YS00MGU2LTk5NGYtZGMxYTk1NTQ3YWVlLnBkZiJ9"
+    ],
+    [
+     "Primicias, RIMPE",
+     "https://www.primicias.ec/economia/sri-cambio-contribuyentes-rimpe-ecuador-impuestos-enero-140468/"
+    ],
+    [
+     "Decreto 538, salario básico",
+     "https://burotributario.com.ec/wp-content/uploads/2026/12/RO-419-3S-Se-fija-el-Salario-Basico-Unificado-del-trabajador-en-general-en-USD-500-mensuales-a-partir-01enero-2027-30-NOVIEMBRE-2026-Decreto-Ejecutivo-No-538.pdf"
+    ],
+    [
+     "Primicias, matrícula",
+     "https://www.primicias.ec/economia/carros-pago-adicional-matricula-impuesto-ecuador-sri-140494/"
+    ],
+    [
+     "Primicias, combustibles",
+     "https://www.primicias.ec/economia/precio-gasolina-extra-ecopais-diesel-diciembre2026-enero2027-ecuador-139276/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "plazos",
+    "nomina",
+    "decimos"
+   ]
+  },
+  {
+   "id": "firma",
+   "fecha": "28 dic",
+   "titulo": "Sin firma electrónica no hay factura: el Banco Central frena los trámites nuevos",
+   "bajada": "El ataque informático al Registro Civil dejó suspendida la atención presencial. Renovar en línea todavía es posible.",
+   "parrafos": [
+    "Desde el lunes 28, el Banco Central no atiende en persona los trámites de firma electrónica. La firma electrónica es el certificado digital que da validez a un documento o a una factura. No hay fecha de regreso: la medida rige hasta nuevo aviso.",
+    "Por internet siguen dos trámites, y solo para quien ya tiene un certificado del Banco Central: renovarlo, desde dos meses antes de que venza, y recuperar la contraseña. Lo que está detenido es la primera emisión.",
+    "El origen es el ataque al Registro Civil, que también suspendió la entrega de cédulas y pasaportes. La institución habla de un restablecimiento progresivo, sin plazo, y descarta que se hayan filtrado datos.",
+    "El mismo lunes hubo fallas en aplicaciones de bancos y cooperativas. La organización Usuarios Digitales habló de al menos cinco entidades. No hay confirmación de que las dos cosas estén relacionadas."
+   ],
+   "significa": "Toca a quien abre un negocio ahora, a quien se le vence el certificado y a quien pensaba pasarse al facturador en línea, que exige firma vigente. No afecta a quien tiene su certificado al día. El Banco Central no es el único emisor: hay entidades privadas acreditadas, aunque también podrían demorarse si dependen de los datos del Registro Civil.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/banco-central-restriccion-servicios-ataque-registro-civil-cooperativa-policia-140396/"
+    ],
+    [
+     "Vistazo",
+     "https://www.vistazo.com/actualidad/2026-12-28-banco-central-ecuador-suspende-atencion-presencial-firma-electronica-AL11386170"
+    ],
+    [
+     "El Comercio, fallas en bancos",
+     "https://www.elcomercio.com/actualidad/negocios/usuarios-reportan-fallas-en-servicios-digitales-de-bancos-y-cooperativas/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "facturador",
+    "plazos",
+    "pagos"
+   ]
+  },
+  {
+   "id": "nomina",
+   "fecha": "30 dic",
+   "titulo": "Un trabajador que gana el básico costará al menos USD 24,51 más al mes",
+   "bajada": "El salario sube USD 18, pero arrastra aportes, décimos y fondo de reserva. Con la ley de décimos serían USD 33,80.",
+   "parrafos": [
+    "El Decreto 538 fija el salario básico en USD 500 desde el 1 de enero, frente a los USD 482 de 2026. Cubre también a trabajadores agrícolas, del hogar, de la microempresa y operarios de artesanías.",
+    "El costo real se arma por partes. A los USD 18 se suman USD 2,01 de aporte patronal al IESS, 11,15%. Luego USD 1,50 por el décimo tercero, USD 1,50 por el décimo cuarto y USD 1,50 por el fondo de reserva, que se paga desde el segundo año de trabajo.",
+    "Si la Ley de Alivio Financiero se publica como fue aprobada, se agregan USD 111,50 al año, unos USD 9,29 al mes. El total llega a USD 33,80."
+   ],
+   "significa": "En un negocio con diez trabajadores que ganan el básico son USD 245 más al mes, o USD 338 con la ley. Al año, USD 2.941 o USD 4.056. No incluye vacaciones, utilidades ni horas extra. Quien paga más del básico no está obligado por este decreto a subir los sueldos, aunque el décimo cuarto sí sube para todos.",
+   "fuentes": [
+    [
+     "Decreto 538, Registro Oficial 419",
+     "https://burotributario.com.ec/wp-content/uploads/2026/12/RO-419-3S-Se-fija-el-Salario-Basico-Unificado-del-trabajador-en-general-en-USD-500-mensuales-a-partir-01enero-2027-30-NOVIEMBRE-2026-Decreto-Ejecutivo-No-538.pdf"
+    ],
+    [
+     "El Universo, aportes",
+     "https://www.eluniverso.com/economia/finanzas-personales/aportes-al-iess-sobre-decimos-asi-se-aplicaran-para-los-trabajadores-que-mensualizan-o-acumulan-nota/"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Costo mensual adicional por trabajador, USD",
+    "filas": [
+     [
+      "Solo salario",
+      18
+     ],
+     [
+      "Con sus beneficios",
+      24.51
+     ],
+     [
+      "Si se publica la ley",
+      33.8
+     ]
+    ],
+    "decimales": 2,
+    "sufijo": ""
+   },
+   "conecta": [
+    "decimos",
+    "enero",
+    "camaron"
+   ]
+  },
+  {
+   "id": "camaron",
+   "fecha": "29 dic",
+   "titulo": "China compra 40% más camarón ecuatoriano, pero paga menos por kilo",
+   "bajada": "Ecuador superó a Rusia como el mayor proveedor de productos del mar de China por volumen en noviembre.",
+   "parrafos": [
+    "China importó en noviembre 70.970 toneladas de camarón congelado de Ecuador, 40,4% más que un año antes. Es cerca del 75% de todo lo que compra en esa categoría.",
+    "El precio va en sentido contrario. El promedio que paga China por ese tipo de camarón, de todos los orígenes, bajó 12,1%, a USD 4,93 por kilo.",
+    "El conjunto de los productos del mar que Ecuador vende allá lo confirma. El volumen subió 34% y el valor 23,7%, hasta USD 310,5 millones. El kilo promedio pasó de unos USD 4,67 a USD 4,31, una baja de 7,7%, según el cálculo de este diario.",
+    "Ayer contamos que en Estados Unidos el índice de precios también está en su nivel más bajo desde octubre de 2024. Los dos mercados grandes empujan en la misma dirección."
+   ],
+   "significa": "El sector vende más y factura más, pero gana menos por kilo. A quien tiene costos altos de alimento, energía y crédito, el volumen no le compensa. El efecto sigue a balanceado, transporte, empaque y empleo en Guayas, El Oro, Santa Elena y Manabí.",
+   "fuentes": [
+    [
+     "Undercurrent News, aduanas de China",
+     "https://www.undercurrentnews.com/2026/12/29/chinas-seafood-import-value-rises-12-to-2-13bn-as-shrimp-squid-shipments-surge/"
+    ],
+    [
+     "Diligence Diario",
+     "https://www.diligence.ec/p/diligence-diario-30-de-diciembre-e09"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Ventas de productos del mar a China, cambio anual a noviembre",
+    "filas": [
+     [
+      "Volumen",
+      34.0
+     ],
+     [
+      "Valor",
+      23.7
+     ]
+    ],
+    "decimales": 1,
+    "sufijo": "%"
+   },
+   "conecta": [
+    "nomina",
+    "eudr",
+    "reservas"
+   ]
+  },
+  {
+   "id": "eudr",
+   "fecha": "30 dic",
+   "titulo": "Europa exige desde hoy probar que el cacao y el café no vienen de bosque talado",
+   "bajada": "La regla empieza para importadores grandes y medianos. Los pequeños tienen hasta el 30 de junio de 2027.",
+   "parrafos": [
+    "El reglamento europeo contra la deforestación cubre cacao, café, palma, madera, ganado bovino, soja y caucho. El producto no puede venir de tierra deforestada después del 31 de diciembre de 2020.",
+    "La obligación legal es del importador en Europa. Antes de vender debe presentar una declaración con la ubicación geográfica de las fincas, las fechas de producción y una evaluación de riesgo. En la práctica, pide esos datos a su proveedor en Ecuador.",
+    "La Comisión Europea clasificó a Ecuador como país de riesgo estándar. No es una prohibición, pero impide usar el trámite simplificado que tienen los países de riesgo bajo.",
+    "Llega en un mal año para el cacao. El presidente de Anecacao, Carlos Sánchez, calcula que las exportaciones cerrarán 2026 en unos USD 3.000 millones, frente a USD 4.300 millones en 2025, por la caída del precio. Prevé además hasta 25% menos producción entre diciembre y marzo por El Niño."
+   ],
+   "significa": "Toca a exportadores, centros de acopio y fincas de cacao, café, palma y madera. No toca al banano, al camarón ni a las flores. El lote sin coordenadas pierde el mercado europeo o se vende con descuento en otro destino. Quien ya tiene trazabilidad, es decir, el registro del origen de cada lote, gana poder para negociar.",
+   "fuentes": [
+    [
+     "Comisión Europea",
+     "https://trade.ec.europa.eu/access-to-markets/en/news/eudr-regulation-takes-effect-30-december-2026"
+    ],
+    [
+     "El Oriente",
+     "https://www.eloriente.com/articulo/ecuador-enfrenta-nuevas-exigencias-europeas-para-sus-exportaciones/60569"
+    ],
+    [
+     "Vistazo, entrevista a Anecacao",
+     "https://www.vistazo.com/negocios/economia/2026-12-22-exportaciones-cacao-descenso-lluvias-entrevista-carlos-sanchez-anecacao-ecuador-BL11380122"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Exportaciones de cacao, millones de USD",
+    "filas": [
+     [
+      "2025",
+      4300
+     ],
+     [
+      "2026, estimación del gremio",
+      3000
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "camaron",
+    "reservas"
+   ]
+  },
+  {
+   "id": "sercop",
+   "fecha": "28 dic",
+   "titulo": "Venderle al Estado: así se puntuarán ahora las ofertas",
+   "bajada": "El SERCOP publicó el instructivo de Mejor Valor por Dinero, obligatorio para entidades y proveedores.",
+   "parrafos": [
+    "La Resolución R.E-SERCOP-2026-0009 rige desde el 28 de diciembre. Lleva ese principio a todas las fases de la compra pública, desde la planificación hasta el cumplimiento del contrato. Dice expresamente que no crea requisitos nuevos.",
+    "En licitaciones y consultorías la evaluación tiene dos etapas. Primero se cumple o no se cumple con el mínimo. Después se reparten hasta 100 puntos. Una misma condición no puede exigirse como mínimo y además dar puntaje: si se piden cinco años de experiencia, solo puntúa lo que pase de cinco.",
+    "En la subasta inversa, usada para bienes y servicios estandarizados de más de USD 10.000, se mantiene el esquema de cumplir y pujar por precio. En consultoría, el costo no puede pesar más de 20%. Las especificaciones deben describir para qué sirve el bien, sin apuntar a una marca."
+   ],
+   "significa": "Toca a cualquier empresa que venda al Estado. Lo ofrecido para ganar puntos pasa completo al contrato y se exige en la ejecución: prometer de más puede salir caro. Los puntajes de los ejemplos son referenciales; el que vale es el del pliego de cada proceso.",
+   "fuentes": [
+    [
+     "Registro Oficial 437, Noveno Suplemento",
+     "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOWVkZmNhNDQtNjBjOC00OWJkLTg4ODItYmZlYjdmYzY3OGQ1LnBkZiJ9"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "vial",
+    "frenos"
+   ]
+  },
+  {
+   "id": "frenos",
+   "fecha": "28 dic",
+   "titulo": "Las pastillas de freno tendrán un reglamento nuevo desde junio",
+   "bajada": "La norma técnica obligatoria se actualiza después de trece años. Hay plazo para agotar los certificados actuales.",
+   "parrafos": [
+    "El Ministerio de Desarrollo Económico y Productivo aprobó la segunda revisión del reglamento RTE INEN 053, sobre el material de fricción de los frenos de automotores. Reemplaza a la versión de 2013.",
+    "Entra en vigor seis meses después de publicarse, es decir, hacia el 29 de junio de 2027. Los certificados emitidos con la norma anterior se aceptarán hasta nueve meses más, siempre que sigan vigentes.",
+    "El 29 de diciembre se publicaron también reglamentos obligatorios actualizados para calentadores de agua eléctricos, tanto los instantáneos como los de tanque."
+   ],
+   "significa": "Toca a importadores y fabricantes de repuestos, y a quienes venden calentadores eléctricos. No es un impuesto ni sube el arancel. El costo está en certificar de nuevo y en no quedarse con mercadería que después no pueda ingresar. Los pedidos del segundo semestre ya deben mirar la norma nueva.",
+   "fuentes": [
+    [
+     "Registro Oficial 437, Octavo Suplemento",
+     "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWMzY2M4ZTktYWQ5Yy00ZjI4LWJjZjItYWUyNjBiMDUwYmE4LnBkZiJ9"
+    ],
+    [
+     "Registro Oficial 438, Tercer Suplemento",
+     "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzU4NGNlZjYtMjc4NC00NDJkLThlZWItNDU4M2Y2MGI2NjI0LnBkZiJ9"
+    ],
+    [
+     "Registro Oficial 438, Segundo Suplemento",
+     "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYWRiNjBlZmMtZjMxYS00OWFkLTg3OWEtYjEzYmMzZWYxZmY5LnBkZiJ9"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "sercop"
+   ]
+  },
+  {
+   "id": "reservas",
+   "fecha": "24 dic",
+   "titulo": "Las reservas bajan USD 393 millones en una semana, pero cierran el año más altas",
+   "bajada": "Quedaron en USD 11.210 millones el 24 de diciembre, 14% más que al terminar 2025.",
+   "parrafos": [
+    "Las reservas internacionales son el dinero y los activos líquidos que administra el Banco Central para hacer pagos al exterior y respaldar los depósitos de la banca y del Estado. Son la liquidez del sistema en una economía que no imprime dólares.",
+    "El 18 de diciembre sumaban USD 11.602,5 millones. Seis días después eran USD 11.209,7 millones, una baja de 3,4%. Frente a los USD 9.795,1 millones del 31 de diciembre de 2025, el aumento es de USD 1.414,6 millones.",
+    "El dato semanal no explica por sí solo la causa. Diciembre concentra pagos del Estado, décimos y compras externas, y un movimiento de este tamaño puede revertirse. Conviene mirar la tendencia de varios meses antes de sacar conclusiones."
+   ],
+   "significa": "No hay una alarma. El colchón es mayor que hace un año. La prueba viene en 2027: gasto por El Niño, pagos de deuda y un financiamiento externo más caro. Si las reservas bajaran varias semanas seguidas, los bancos cuidarían más su liquidez y el crédito se encarecería o tardaría más.",
+   "fuentes": [
+    [
+     "Banco Central, boletín semanal 960",
+     "https://contenido.bce.fin.ec/documentos/Estadisticas/SectorMonFin/IMS_960_24122026.pdf"
+    ],
+    [
+     "Banco Central, boletín 913",
+     "https://contenido.bce.fin.ec/documentos/Estadisticas/SectorMonFin/IMS_913_30012026.pdf"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Reservas internacionales, millones de USD",
+    "filas": [
+     [
+      "31 dic 2025",
+      9795.1
+     ],
+     [
+      "18 dic 2026",
+      11602.5
+     ],
+     [
+      "24 dic 2026",
+      11209.7
+     ]
+    ],
+    "decimales": 1,
+    "sufijo": ""
+   },
+   "conecta": [
+    "fed",
+    "bolsa",
+    "crudo"
+   ]
+  },
+  {
+   "id": "bolsa",
+   "fecha": "28 dic",
+   "titulo": "Más empresas se financian en la bolsa, aunque el Estado compite por el mismo dinero",
+   "bajada": "El papel comercial creció 42% y las obligaciones 37% entre enero y noviembre.",
+   "parrafos": [
+    "Las empresas colocaron USD 1.121,9 millones en papel comercial, deuda de menos de un año, y USD 1.072,9 millones en obligaciones, deuda de mayor plazo. Las titularizaciones, que convierten cobros futuros en dinero de hoy, sumaron USD 479,8 millones, 46% más. La comparación es con enero a noviembre de 2025.",
+    "El mercado total creció menos: 4%, a USD 17.364 millones. En la lista de los mayores emisores están Banco Pichincha, con USD 235 millones en papel comercial, y Pronaca, con USD 100 millones. Fadesa, Agripac, Adelca y La Fabril emitieron USD 20 millones cada una.",
+    "El Estado también acude. Los bonos públicos negociados subieron 37%, a USD 2.982,6 millones.",
+    "En Guayaquil, la bolsa renovó su directorio para 2026 a 2028. Lo presidirá Miguel Ángel González Guzmán, en reemplazo de Fausto Ortiz de la Cadena."
+   ],
+   "significa": "Para una empresa mediana con cuentas auditadas y ordenadas, la bolsa ya es una alternativa real al banco, donde la tasa promedio es 9,18% en el segmento empresarial y 8,52% en pymes. Para una pequeña, el costo de emitir suele pesar demasiado. El freno posible es el Estado: si coloca más bonos internos, las empresas tendrán que pagar más por el mismo ahorro.",
+   "fuentes": [
+    [
+     "Primicias, con datos de la Bolsa de Quito",
+     "https://www.primicias.ec/economia/bolsa-valores-empresas-liquidez-dinero-emisiones-139827/"
+    ],
+    [
+     "Diligence Diario",
+     "https://www.diligence.ec/p/diligence-diario-30-de-diciembre-e09"
+    ],
+    [
+     "Banco Central, tasas",
+     "https://contenido.bce.fin.ec/documentos/Estadisticas/SectorMonFin/TasasInteres/Indice.htm"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Crecimiento de enero a noviembre de 2026",
+    "filas": [
+     [
+      "Titularizaciones",
+      46
+     ],
+     [
+      "Papel comercial",
+      42
+     ],
+     [
+      "Obligaciones",
+      37
+     ],
+     [
+      "Bonos del Estado",
+      37
+     ],
+     [
+      "Mercado total",
+      4
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": "%"
+   },
+   "conecta": [
+    "reservas",
+    "mora",
+    "fed"
+   ]
+  },
+  {
+   "id": "mora",
+   "fecha": "21 dic",
+   "titulo": "Pagar el mínimo de la tarjeta evitaría el interés por mora",
+   "bajada": "La reforma está aprobada y espera la decisión del Presidente. También limita los cargos de cobranza.",
+   "parrafos": [
+    "La Asamblea aprobó con 84 votos una reforma al Código Monetario y Financiero. Si el cliente paga a tiempo el valor mínimo de su tarjeta, el banco no podrá cobrarle interés por mora, que es el recargo por atraso.",
+    "En los demás créditos, la mora se calcularía solo sobre el capital de la cuota vencida y no sobre la deuda completa. Tampoco se podrá trasladar al cliente el costo ordinario de cobrarle, ni cobrar intereses sobre intereses.",
+    "El Presidente tiene 30 días desde que recibe el texto para aprobarlo o vetarlo. La Asamblea está en receso hasta el 11 de enero, pero la publicación puede ocurrir antes."
+   ],
+   "significa": "Aún no rige. Si se publica, alivia a hogares y negocios que se atrasan. Ojo con la confusión: pagar el mínimo evita la mora, no el interés normal, que en consumo promedia 15,74% al año. Los bancos perderían un ingreso y podrían compensarlo siendo más selectivos con los clientes de mayor riesgo.",
+   "fuentes": [
+    [
+     "Vistazo",
+     "https://www.vistazo.com/negocios/economia/2026-12-22-adios-interes-mora-cuando-clientes-hayan-pagado-valor-minimo-tarjetas-credito-KE11379829"
+    ],
+    [
+     "Extra",
+     "https://www.extra.ec/noticia/ecuador/asamblea-nacional-entra-receso-pasara-leyes-aprobadas-diciembre-172089.html"
+    ],
+    [
+     "Banco Central, tasas",
+     "https://contenido.bce.fin.ec/documentos/Estadisticas/SectorMonFin/TasasInteres/Indice.htm"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "bolsa",
+    "pagos"
+   ]
+  },
+  {
+   "id": "pagos",
+   "fecha": "29 dic",
+   "titulo": "Los pagos inmediatos entre bancos ya tienen calendario",
+   "bajada": "Las entidades grandes deben adoptar el mismo lenguaje técnico hasta el 31 de marzo de 2027.",
+   "parrafos": [
+    "El Banco Central reformó la norma de las transferencias en tiempo real. Obliga a que todas las redes de pago hablen el mismo idioma informático y usen los mismos códigos de respuesta.",
+    "Las redes y entidades con activos de USD 1.500 millones o más tienen plazo hasta el 31 de marzo de 2027 para los pagos dentro de su propia red. Las menores, hasta el 29 de octubre de 2027.",
+    "El paso que más importa al público, transferir al instante entre redes distintas, llegará cuando entre en producción el Sistema Integrador de Pagos del Banco Central. La norma no fija esa fecha."
+   ],
+   "significa": "Para un comercio, significa cobrar en segundos sin depender de que el cliente use el mismo banco. No obliga a las empresas a hacer nada todavía. Cuando funcione entre redes, puede reducir el uso de efectivo y presionar a la baja el costo de cobrar con tarjeta, pero eso dependerá de las tarifas que se fijen.",
+   "fuentes": [
+    [
+     "Resolución BCE-GG-023-2026, Registro Oficial 438",
+     "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMWNmNTQ1MDctNDc1YS00MGU2LTk5NGYtZGMxYTk1NTQ3YWVlLnBkZiJ9"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "firma",
+    "mora"
+   ]
+  },
+  {
+   "id": "fed",
+   "fecha": "30 dic",
+   "titulo": "La Reserva Federal publica hoy las actas que pueden encarecer el crédito de 2027",
+   "bajada": "El mercado ve cerca de 85% de probabilidad de otra alza en enero. La inflación que más vigila está en 3,4%.",
+   "parrafos": [
+    "A las 14:00 se conocerán las actas de la reunión de diciembre, cuando la tasa subió a un rango de 4,00% a 4,25%. Fue la segunda alza del año. Los funcionarios proyectan dos o tres más en 2027.",
+    "La razón es la inflación. En noviembre, el índice de gasto de los consumidores subió 3,8% en un año. Sin alimentos ni energía fue 3,4%, el nivel más alto desde noviembre de 2023. La meta es 2%.",
+    "El bono de Estados Unidos a diez años rinde alrededor de 5,07%. Es la base con la que se calcula el costo de la deuda en dólares de casi todo el mundo."
+   ],
+   "significa": "Ecuador usa el dólar y no decide su tasa. El Estado, que planea colocar USD 2.000 millones en bonos externos, pagaría más: con el riesgo país en 550 puntos y el bono en 5,07%, una referencia gruesa es 10,6% anual. A bancos y empresas les llega por las líneas del exterior, con meses de demora. Al ahorrista le conviene: los depósitos a plazo tenderían a pagar mejor.",
+   "fuentes": [
+    [
+     "Yahoo Finance",
+     "https://ca.finance.yahoo.com/news/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"
+    ],
+    [
+     "Plus500, probabilidad de alza",
+     "https://us.plus500.com/en/newsandmarketinsights/oil-gold-dollar-asian-stocks-year-end-2026"
+    ],
+    [
+     "IC, mercados del 30 de diciembre",
+     "https://www.ic.com/blog/u-s-futures-steady-ahead-of-fed-minutes-30th-december-2026-ic/"
+    ],
+    [
+     "Diligence Diario",
+     "https://www.diligence.ec/p/diligence-diario-30-de-diciembre-e09"
+    ],
+    [
+     "Datulis, riesgo país",
+     "https://datulis.com/monetario-y-financiero/riesgo-pais/ecuador"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "reservas",
+    "bolsa",
+    "crudo"
+   ]
+  },
+  {
+   "id": "crudo",
+   "fecha": "30 dic",
+   "titulo": "El petróleo pierde más de 7% en una semana por exceso de inventarios",
+   "bajada": "El WTI se negociaba esta mañana en USD 77,92 y el Brent en USD 88,12.",
+   "parrafos": [
+    "Los inventarios de crudo de Estados Unidos subieron 8,5 millones de barriles en la semana al 25 de diciembre, según el gremio petrolero API. El mercado esperaba una baja. El dato oficial sale hoy.",
+    "El 22 de diciembre el WTI, la referencia para el crudo ecuatoriano, cerró en USD 84,34. Desde entonces cae 7,6%. El Brent, referencia europea, baja 6,2%.",
+    "Los ataques a buques en Oriente Medio no han sostenido el precio. S&P Global advierte de otro riesgo: la tensión con Cuba podría encarecer el flete y el seguro del diésel que sale del golfo de México.",
+    "Ecuador recibió de Estados Unidos 24,9 millones de barriles de destilados, sobre todo diésel, entre enero y septiembre: 9,8% más que un año antes. Por ahora no hay señales de demoras hacia el país."
+   ],
+   "significa": "El Estado recibe menos por el barril que exporta y paga menos por el combustible que importa. Con la refinería de Esmeraldas parada, importa más, y por eso el alivio pesa. Para empresas y hogares, si la baja se mantiene, reduce la presión sobre el precio de los combustibles del 12 de enero, aunque ese ajuste depende de una fórmula y de promedios.",
+   "fuentes": [
+    [
+     "Invezz",
+     "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
+    ],
+    [
+     "Diligence Diario, con datos de la EIA y S&P",
+     "https://www.diligence.ec/p/diligence-diario-30-de-diciembre-e09"
+    ]
+   ],
+   "grafico": {
+    "titulo": "WTI, USD por barril",
+    "filas": [
+     [
+      "22 dic",
+      84.34
+     ],
+     [
+      "29 dic",
+      78.93
+     ],
+     [
+      "30 dic, mañana",
+      77.92
+     ]
+    ],
+    "decimales": 2,
+    "sufijo": ""
+   },
+   "conecta": [
+    "fed",
+    "enero",
+    "vial"
+   ]
+  },
+  {
+   "id": "vial",
+   "fecha": "29 dic",
+   "titulo": "Más de USD 1.000 millones para rehacer vías y tarifas de peaje que se revisarán",
+   "bajada": "El Gobierno anunció 12 proyectos en ocho provincias. No detalló de dónde saldrá el dinero.",
+   "parrafos": [
+    "El ministro de Infraestructura, Roberto Luque, presentó el Plan Nacional de Reconstrucción Vial. El Niño deja 23 puentes destruidos, 87 con daños y más de 100 kilómetros de carretera afectados.",
+    "El plan rehabilita ejes como Cuenca, Girón y Pasaje; Cuenca, Molleturo y El Empalme; y Balbanera, Pallatanga y Cumandá. Amplía Machachi, Alóag y Tambillo, y el tramo Ambato a Riobamba. Incluye obras nuevas, como el corredor de Nobol a Progreso y el quinto puente de Guayaquil.",
+    "Las tarifas de los peajes concesionados se actualizarán a cambio de inversión y mantenimiento. Las vías reconstruidas con dinero público también tendrán peaje al terminar. Habrá rebajas de hasta 75% para vecinos y usuarios frecuentes. Aún no hay valores ni fechas."
+   ],
+   "significa": "Es un anuncio, no un presupuesto aprobado. Para la carga suma un costo por kilómetro que terminará en el flete. A cambio, menos cierres y desvíos ahorran tiempo y combustible. Para constructoras, canteras y proveedores de materiales es la mayor cartera pública a la vista, con el riesgo conocido: cuándo paga el Estado.",
+   "fuentes": [
+    [
+     "Vistazo",
+     "https://www.vistazo.com/actualidad/2026-12-29-gobierno-plan-de-reconstruccion-vial-mas-usd-1-000-millones-IL11388819"
+    ],
+    [
+     "Teleamazonas",
+     "https://www.teleamazonas.com/actualidad/noticias/ecuador/plan-nacional-reconstruccion-vial-nino-peajes-ecuador-137288/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "sercop",
+    "crudo"
+   ]
+  }
+ ],
+ "breves": [
+  [
+   "La Aduana publicó tres procedimientos sobre la duda razonable, el proceso con el que cuestiona el valor declarado de una importación.",
+   "Registro Oficial 437",
+   "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMWIwNDQ4NTItZmNiNS00ODIyLTkzZTAtZDJkN2U4YTcwMmQyLnBkZiJ9"
+  ],
+  [
+   "Colombia baja a 28,4% la tasa máxima del crédito de consumo para enero. En enero de 2026 era 24,36%.",
+   "Diligence Diario",
+   "https://www.diligence.ec/p/diligence-diario-30-de-diciembre-e09"
+  ],
+  [
+   "Perú conversa con Hyundai para instalar un astillero y con inversionistas chinos para ensamblar vehículos y baterías.",
+   "Diligence Diario",
+   "https://www.diligence.ec/p/diligence-diario-30-de-diciembre-e09"
+  ],
+  [
+   "Las ventas no petroleras de Ecuador a Perú crecieron 31% entre enero y agosto de 2026, a USD 511 millones.",
+   "Expreso, 19 oct",
+   "https://www.expreso.ec/economia-y-negocios/exportaciones-peru-crecen-31-persiste-deficit-comercial-299986.html"
+  ],
+  [
+   "El oro cae más de 17% en 2026, su peor año desde 2013, y cotiza cerca de USD 3.550 la onza.",
+   "Plus500",
+   "https://us.plus500.com/en/newsandmarketinsights/oil-gold-dollar-asian-stocks-year-end-2026"
+  ],
+  [
+   "La Asamblea está en receso hasta el 11 de enero; las leyes ya aprobadas pueden publicarse mientras tanto.",
+   "Extra",
+   "https://www.extra.ec/noticia/ecuador/asamblea-nacional-entra-receso-pasara-leyes-aprobadas-diciembre-172089.html"
+  ]
+ ],
+ "mercados": {
+  "resumen": "El petróleo WTI se negociaba esta mañana en USD 77,92 y el Brent en USD 88,12. El riesgo país está en 550 puntos, con dato del 28 de diciembre. Las reservas internacionales bajaron a USD 11.209,7 millones. El euro vale USD 1,0677 y un dólar equivale a 3.419,64 pesos colombianos. La inflación anual de Ecuador fue de 2,0% en noviembre, sin dato nuevo.",
+  "tablas": [
+   {
+    "titulo": "El país",
+    "cabecera": [
+     "",
+     "Último",
+     "Hace un año"
+    ],
+    "filas": [
+     [
+      "Inflación anual, nov.",
+      "2,00%",
+      "1,91% en dic. 2025"
+     ],
+     [
+      "PIB, tercer trimestre",
+      "5,3%",
+      "frente al mismo trimestre de 2025"
+     ],
+     [
+      "PIB de 2026, millones de USD",
+      "136.017",
+      "130.321"
+     ],
+     [
+      "Empleo adecuado, nov.",
+      "41,3%",
+      "36,3%"
+     ],
+     [
+      "Desempleo, nov.",
+      "2,8%",
+      "3,3%"
+     ],
+     [
+      "Riesgo país, 28 dic.",
+      "550",
+      "unos 502"
+     ],
+     [
+      "Reservas, millones de USD, 24 dic.",
+      "11.209,7",
+      "9.795,1 al 31 dic. 2025"
+     ],
+     [
+      "Tasa corporativa, dic.",
+      "6,94%",
+      ""
+     ],
+     [
+      "Tasa pymes, dic.",
+      "8,52%",
+      ""
+     ],
+     [
+      "Tasa consumo, dic.",
+      "15,74%",
+      ""
+     ],
+     [
+      "Depósitos a plazo, dic.",
+      "4,91%",
+      ""
+     ]
+    ],
+    "nota": "Datos nuevos: riesgo país y reservas. Los demás, sin cambio. El PIB en dólares de 2026 es previsión del Banco Central; el de 2025 es preliminar."
+   },
+   {
+    "titulo": "Mercados y monedas",
+    "cabecera": [
+     "",
+     "Último",
+     "Hace un año"
+    ],
+    "filas": [
+     [
+      "Petróleo WTI, USD, 30 dic.",
+      "77,92",
+      "unos 58"
+     ],
+     [
+      "Petróleo Brent, USD, 30 dic.",
+      "88,12",
+      ""
+     ],
+     [
+      "S&P 500, puntos, 29 dic.",
+      "7.393",
+      ""
+     ],
+     [
+      "Nasdaq, puntos, 29 dic.",
+      "24.936",
+      ""
+     ],
+     [
+      "Bono EE. UU. a 10 años, 30 dic.",
+      "5,07%",
+      ""
+     ],
+     [
+      "Oro, USD la onza, 30 dic.",
+      "unos 3.550",
+      "unos 4.340"
+     ],
+     [
+      "Euro, USD, 29 dic.",
+      "1,0677",
+      "unos 1,175"
+     ],
+     [
+      "Yuan por dólar, 29 dic.",
+      "6,674",
+      "unos 6,99"
+     ],
+     [
+      "Peso colombiano por dólar, 30 dic.",
+      "3.419,64",
+      "3.706,97"
+     ],
+     [
+      "Sol peruano por dólar, 28 dic.",
+      "3,504",
+      ""
+     ],
+     [
+      "Tasa de la Reserva Federal",
+      "4,00% a 4,25%",
+      "3,50% a 3,75%"
+     ]
+    ],
+    "nota": "Petróleo, oro y bono: cotizaciones de la mañana, antes de abrir Nueva York. En doce meses el dólar subió frente al euro y bajó frente al yuan y al peso colombiano."
+   },
+   {
+    "titulo": "Ecuador y sus vecinos",
+    "cabecera": [
+     "",
+     "Crece",
+     "Inflación",
+     "Riesgo",
+     "PIB por persona"
+    ],
+    "resalta": "Ecuador",
+    "filas": [
+     [
+      "Ecuador",
+      "2,6%",
+      "2,0%",
+      "602",
+      "7.575"
+     ],
+     [
+      "Perú",
+      "3,0%",
+      "6,27%",
+      "131",
+      "11.498"
+     ],
+     [
+      "Colombia",
+      "2,1%",
+      "6,62%",
+      "249",
+      "10.726"
+     ],
+     [
+      "Chile",
+      "-0,5%",
+      "4,8%",
+      "110",
+      "19.961"
+     ],
+     [
+      "Brasil",
+      "2,0%",
+      "4,82%",
+      "188",
+      "12.397"
+     ],
+     [
+      "México",
+      "1,9%",
+      "3,88%",
+      "237",
+      "16.191"
+     ]
+    ],
+    "nota": "Crecimiento de 2026: proyección de la CEPAL, diciembre. Inflación anual a noviembre. Riesgo país al cierre de noviembre; el de Ecuador está ahora en 550. PIB por persona en USD: Fondo Monetario."
+   }
+  ],
+  "series": [
+   {
+    "titulo": "Inflación anual de Ecuador",
+    "grafico": {
+     "titulo": "En porcentaje",
+     "filas": [
+      [
+       "2021",
+       1.94
+      ],
+      [
+       "2022",
+       3.74
+      ],
+      [
+       "2023",
+       1.35
+      ],
+      [
+       "2024",
+       0.53
+      ],
+      [
+       "2025",
+       1.91
+      ],
+      [
+       "2026, nov.",
+       2
+      ]
+     ],
+     "decimales": 2,
+     "sufijo": "%"
+    },
+    "nota": "A diciembre de cada año; 2026 es a noviembre. Banco Central e INEC."
+   },
+   {
+    "titulo": "Salario básico unificado",
+    "grafico": {
+     "titulo": "USD al mes",
+     "filas": [
+      [
+       "2023",
+       450
+      ],
+      [
+       "2024",
+       460
+      ],
+      [
+       "2025",
+       470
+      ],
+      [
+       "2026",
+       482
+      ],
+      [
+       "2027",
+       500
+      ]
+     ],
+     "decimales": 0,
+     "sufijo": ""
+    },
+    "nota": "El valor de 2027 rige desde el 1 de enero, según el Decreto 538."
+   }
+  ],
+  "recordar": {
+   "titulo": "Para recordar hoy: reservas internacionales, 11.210",
+   "texto": "Son USD 11.210 millones que administra el Banco Central: la liquidez con la que el país paga al exterior y respalda depósitos. Ecuador no imprime dólares, así que este colchón importa más que en países con moneda propia. Al cierre de 2025 eran USD 9.795 millones.",
+   "repaso": "Si el riesgo país está en 550 puntos, ¿cuánto más que Estados Unidos pagaría Ecuador por endeudarse? Respuesta: 5,50 puntos porcentuales al año."
+  }
+ },
+ "audio": {
+  "archivo": "audio/2026-12-30.mp3",
+  "segundos": 1607,
+  "partes": {
+   "ini": [
+    0.2,
+    6.43
+   ],
+   "plazos": [
+    7.33,
+    118.93
+   ],
+   "firma": [
+    119.83,
+    202.89
+   ],
+   "camaron": [
+    203.79,
+    287.32
+   ],
+   "nomina": [
+    288.22,
+    373.3
+   ],
+   "reservas": [
+    374.2,
+    457.88
+   ],
+   "ana": [
+    458.78,
+    543.32
+   ],
+   "facturador": [
+    544.22,
+    622.41
+   ],
+   "decimos": [
+    623.31,
+    716.61
+   ],
+   "enero": [
+    717.51,
+    802.21
+   ],
+   "eudr": [
+    803.11,
+    893.21
+   ],
+   "sercop": [
+    894.11,
+    970.05
+   ],
+   "frenos": [
+    970.95,
+    1035.34
+   ],
+   "bolsa": [
+    1036.24,
+    1136.94
+   ],
+   "mora": [
+    1137.84,
+    1203.17
+   ],
+   "pagos": [
+    1204.07,
+    1269.27
+   ],
+   "fed": [
+    1270.17,
+    1351.46
+   ],
+   "crudo": [
+    1352.36,
+    1437.7
+   ],
+   "vial": [
+    1438.6,
+    1514.3
+   ],
+   "bre": [
+    1515.2,
+    1566.83
+   ],
+   "mer": [
+    1567.73,
+    1600.97
+   ],
+   "fin": [
+    1601.87,
+    1607.24
+   ]
+  }
+ }
+}
