@@ -2,7 +2,12 @@
  "fecha": "2026-12-30",
  "fechaTexto": "Miércoles 30 de diciembre de 2026",
  "numero": 2,
- "actualizacion": null,
+ "actualizacion": {
+  "hora": "10:52",
+  "titulo": "Pausa de diez días en las importaciones del Estado",
+  "texto": "Del 1 al 10 de enero no se tramitarán las autorizaciones de importación del SERCOP, según la Aduana. Toca a las entidades públicas y a quienes les venden bienes traídos de fuera.",
+  "nota": "licencias"
+ },
  "portada": {
   "principal": "plazos",
   "laterales": [
@@ -70,7 +75,8 @@
    "camaron",
    "eudr",
    "sercop",
-   "frenos"
+   "frenos",
+   "licencias"
   ],
   "Economía": [
    "reservas",
@@ -733,6 +739,35 @@
    "conecta": [
     "sercop",
     "crudo"
+   ]
+  },
+  {
+   "id": "licencias",
+   "fecha": "28 dic",
+   "titulo": "Importaciones del Estado: diez días de enero sin autorizaciones del SERCOP",
+   "bajada": "Del 1 al 10 de enero no se podrán tramitar en la Ventanilla Única Ecuatoriana, por mantenimiento del sistema de compras públicas.",
+   "parrafos": [
+    "La Aduana lo comunicó en su boletín 140-2026, del 28 de diciembre. Durante esos diez días quedan suspendidas la emisión, la gestión y la aprobación de las autorizaciones de licencias de importación del SERCOP, el servicio que administra las compras públicas. La Ventanilla Única es la plataforma donde se piden los permisos para importar.",
+    "Ese permiso no lo necesita cualquier importador. Según la ficha oficial del trámite, está dirigido a entidades públicas que compran bienes o contratan servicios en el exterior. El boletín pide planificar las operaciones con anticipación. No menciona prórrogas para los trámites que queden a medias."
+   ],
+   "significa": "Toca a las entidades públicas que importan y, por ese camino, a las empresas que les venden bienes traídos de fuera. No toca a quien importa para su propio negocio: el boletín solo habla de las autorizaciones del SERCOP, no de los permisos de otras instituciones. No es una multa ni un impuesto: el costo es el tiempo. Una autorización que no salga hasta el 31 de diciembre esperará por lo menos hasta el 11 de enero, y con ella la entrega y el cobro. Conviene revisar qué fecha de entrega dice el contrato.",
+   "fuentes": [
+    [
+     "Aduana, boletín 140-2026",
+     "https://www.aduana.gob.ec/gaceta-boletin/indisponibilidad-por-mantenimiento-programado-de-la-infraestructura-tecnologica-del-servicio-nacional-de-contratacion-publica---sercop-"
+    ],
+    [
+     "Gob.ec, ficha del trámite",
+     "https://www.gob.ec/sercop/tramites/solicitud-autorizacion-importacion-bienes-contratacion-servicios-extranjero"
+    ],
+    [
+     "El Universo",
+     "https://www.eluniverso.com/economia/negocios/suspension-temporal-gestion-solicitudes-autorizaciones-licencias-de-importacion-trabajos-tecnicos-sistema-oficial-de-contratacion-publica-ecuador-2026-nota/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "sercop"
    ]
   }
  ],
