@@ -13,12 +13,12 @@
   ],
   "cuadro": [
    [
-    "Décimos cada mes",
-    "El descuento empieza en el rol de enero. Con sueldo de USD 700 son USD 9,45 al mes."
+    "Si cobra los décimos cada mes",
+    "Con el salario básico de USD 500, recibirá USD 7,88 menos al mes, desde el rol de enero."
    ],
    [
-    "Décimos acumulados",
-    "Se descuenta al cobrar. El primero sería el décimo cuarto de marzo, en Costa y Galápagos."
+    "Si los cobra una vez al año",
+    "De un décimo de USD 500 recibirá USD 452,75. Le descuentan USD 47,25."
    ]
   ]
  },
@@ -95,11 +95,11 @@
    "parrafos": [
     "La ley dejó de ser un proyecto. El Presidente la sancionó el 29 de diciembre, sin observaciones, y se publicó el 30 en el Séptimo Suplemento del Registro Oficial 439. Con eso, el aporte es oficial y rige desde mañana.",
     "El aporte total es de 20,60% sobre el décimo tercero y el décimo cuarto. En la empresa privada, el trabajador pone 9,45% y el empleador 11,15%. En el sector público, 11,45% y 9,15%. El dinero va al fondo que paga las pensiones del IESS, que espera recaudar USD 802 millones en 2027. La pensión futura del trabajador no se calcula distinto por este aporte.",
-    "La ley cobra sobre lo devengado, es decir, lo que el trabajador va ganando desde el 1 de enero de 2027. Con un sueldo de USD 700 y décimos mensualizados, el descuento es de USD 9,45 al mes desde enero: USD 5,51 por el tercero y USD 3,94 por el cuarto. La empresa pone USD 11,15.",
-    "Quien acumula lo verá al cobrar. El primero sería el décimo cuarto de marzo, en Costa y Galápagos. Como ese pago cubre de marzo de 2026 a febrero de 2027, nuestra lectura es que solo aportarían enero y febrero: USD 83,33 de los USD 500, con USD 7,88 del trabajador y USD 9,29 de la empresa. El IESS debe confirmarlo en su reglamento, para el que tiene dos meses, pero el cobro no espera a que lo dicte.",
+    "La ley cobra sobre lo devengado, es decir, lo que el trabajador va ganando desde el 1 de enero de 2027. Tomemos a quien gana el salario básico, USD 500. Sus dos décimos suman USD 1.000 al año y hasta ahora los recibía completos. Desde el 1 de enero le descuentan 9,45%, es decir, USD 94,50 al año, y recibe USD 905,50. Su empleador paga aparte 11,15%, USD 111,50. Es adicional a lo que los dos ya aportan por el sueldo de cada mes.",
+    "Quien cobra los décimos una vez al año verá el descuento ese día. El primero sería el décimo cuarto de marzo, en Costa y Galápagos. Como ese pago cubre de marzo de 2026 a febrero de 2027, nuestra lectura es que solo aportarían enero y febrero: USD 83,33 de los USD 500, con USD 7,88 del trabajador y USD 9,29 de la empresa. El IESS debe confirmarlo en su reglamento, para el que tiene dos meses, pero el cobro no espera a que lo dicte.",
     "La asambleísta Viviana Veloz anunció una demanda ante la Corte Constitucional y pedirá suspender el descuento mientras se resuelve. La Unión Nacional de Educadores también prevé demandar y convocó movilizaciones para el 12 y 13 de enero. Una demanda no suspende la ley por sí sola: mientras la Corte no diga otra cosa, se aplica."
    ],
-   "significa": "Toca a todo empleador con trabajadores en relación de dependencia, público o privado. En un año completo, un trabajador de USD 700 costará USD 133,80 más, que son 11,15% de USD 1.200, la suma de sus dos décimos, y recibirá USD 113,40 menos. No es una multa: es un aporte obligatorio, y no pagarlo a tiempo genera mora con el IESS. Lo urgente es el rol de enero, que debe salir con el descuento para quienes mensualizan. No toca a los décimos ya pagados en diciembre de 2026. Los porcentajes y las fechas vienen de Lexis, AVL y la prensa, que resumen el texto publicado.",
+   "significa": "Toca a todo empleador con trabajadores en relación de dependencia, público o privado. Para una empresa, cada trabajador que gana el básico costará USD 111,50 más al año solo por este cambio. Con diez trabajadores son USD 1.115. No es una multa: es un aporte obligatorio, y no pagarlo a tiempo genera mora con el IESS. Lo urgente es el rol de enero, que debe salir con el descuento para quienes mensualizan. No toca a los décimos ya pagados en diciembre de 2026. Los porcentajes y las fechas vienen de Lexis, AVL y la prensa, que resumen el texto publicado.",
    "fuentes": [
     [
      "Registro Oficial 439, Séptimo Suplemento",
@@ -127,23 +127,23 @@
     ]
    ],
    "grafico": {
-    "titulo": "Aporte anual sobre los dos décimos, sueldo de USD 700",
+    "titulo": "Aporte al año sobre los dos décimos, con el salario básico, USD",
     "filas": [
      [
       "Trabajador privado",
-      113.4
+      94.5
      ],
      [
       "Empresa privada",
-      133.8
+      111.5
      ],
      [
       "Trabajador público",
-      137.4
+      114.5
      ],
      [
       "Entidad pública",
-      109.8
+      91.5
      ]
     ],
     "decimales": 2,
