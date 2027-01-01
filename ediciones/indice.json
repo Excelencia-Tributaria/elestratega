@@ -1,5 +1,12 @@
 [
  {
+  "fecha": "2027-01-01",
+  "texto": "Viernes 1 de enero de 2027",
+  "numero": 4,
+  "titular": "Vuelve el ISD reducido para 2027, pero falta la lista que lo activa",
+  "audio": false
+ },
+ {
   "fecha": "2026-12-31",
   "texto": "Jueves 31 de diciembre de 2026",
   "numero": 3,

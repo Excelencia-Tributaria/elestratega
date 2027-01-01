@@ -1,0 +1,971 @@
+{
+ "fecha": "2027-01-01",
+ "fechaTexto": "Viernes 1 de enero de 2027",
+ "numero": 4,
+ "actualizacion": null,
+ "portada": {
+  "principal": "isd",
+  "laterales": [
+   "agentes",
+   "noventa",
+   "tasas",
+   "crudo"
+  ],
+  "cuadro": [
+   [
+    "Si su producto entra en la lista",
+    "Por cada USD 10.000 que paga a su proveedor del exterior, el impuesto es de USD 250. En medicinas de uso humano, cero."
+   ],
+   [
+    "Si no entra, o mientras no salga la lista",
+    "Calcule con la tarifa general de 5%: USD 500 por cada USD 10.000."
+   ]
+  ]
+ },
+ "agenda": [
+  [
+   "1 ene",
+   "Rigen el salario básico de USD 500, los aportes sobre los décimos, las multas del SRI en salarios básicos y la nueva lista de agentes de retención"
+  ],
+  [
+   "4 ene",
+   "Nueva regla de pago de la renta. Empieza el toque de queda en seis provincias, de 00:00 a 05:00, hasta el 10"
+  ],
+  [
+   "8 ene",
+   "Se habilita el formulario del 1% de la matrícula"
+  ],
+  [
+   "11 ene",
+   "Se duplican los peajes concesionados. La Asamblea vuelve del receso"
+  ],
+  [
+   "12 ene",
+   "Nuevo precio de los combustibles"
+  ],
+  [
+   "27 ene",
+   "La Reserva Federal decide si vuelve a subir su tasa"
+  ]
+ ],
+ "analisis": {
+  "titulo": "Un 2027 para crecer",
+  "parrafos": [
+   "Empieza un año nuevo y hay motivos para mirarlo con confianza. Ecuador llega a 2027 con más empleo, más exportaciones y un crédito más barato para las empresas que hace un año.",
+   "También habrá retos, y todos están conectados. La tasa que sube en Estados Unidos, el precio del petróleo, las lluvias en la Costa y la caja de una pyme son parte del mismo tablero. Quien lo mira completo se anticipa: ordena sus deudas, cuida a sus clientes y reconoce a tiempo dónde están las oportunidades. Y las hay, en los servicios, en el comercio y en la exportación.",
+   "Que 2027 sea un año de salud, trabajo y buenas decisiones para usted, su familia y su empresa. Juguemos juntos esta partida."
+  ],
+  "firma": true
+ },
+ "secciones": {
+  "Impuestos": [
+   "isd",
+   "agentes",
+   "grandes"
+  ],
+  "Empresas": [
+   "noventa",
+   "turnos"
+  ],
+  "Economía": [
+   "tasas",
+   "recaudacion",
+   "cacao"
+  ],
+  "Mundo": [
+   "crudo",
+   "divisas",
+   "cobre"
+  ],
+  "País": [
+   "gasolina"
+  ]
+ },
+ "notas": [
+  {
+   "id": "isd",
+   "fecha": "31 dic",
+   "titulo": "Vuelve el ISD reducido para 2027, pero falta la lista que lo activa",
+   "bajada": "El Decreto 577 baja el impuesto a 2,5% para insumos productivos y a 0% para medicinas. Solo sirve a los productos que nombre un acuerdo ministerial.",
+   "parrafos": [
+    "El ISD es el impuesto a la salida de divisas: se paga cuando el dinero sale del país, por ejemplo al pagar a un proveedor del exterior. La tarifa general es de 5%. El Presidente firmó el 31 de diciembre el Decreto Ejecutivo 577, que fija para 2027 dos tarifas menores: 2,5% para importaciones de sectores productivos y 0% para medicinas de uso humano.",
+    "La rebaja no es para todo importador de esos sectores. Se aplica por producto, según su subpartida, que es el código con el que la aduana identifica cada mercancía. El Ministerio de Desarrollo Económico y Productivo debe publicar la lista en un acuerdo. El decreto le ordena hacerlo de inmediato, pero no pone una fecha.",
+    "Hay un segundo límite: el cupo. El Ministerio fijará el monto máximo que el Estado está dispuesto a dejar de cobrar en 2027 y lo revisará cada trimestre. Cuando se agote, la tarifa vuelve a 5% para todos. Ya ocurrió: en 2026 el cupo fue de USD 250 millones y la lista quedó sin efecto en diciembre."
+   ],
+   "significa": "Toca a quien importa bienes para producir o medicinas. No toca a los pagos de servicios al exterior ni a los dividendos. Por cada USD 10.000 pagados a un proveedor son USD 500 con la tarifa general, USD 250 con la reducida y nada con la de 0%. El decreto rige desde hoy, pero sin la lista no hay producto que pueda reclamar la rebaja: lo prudente es calcular el costo con 5%. Que un producto estuviera en la lista de 2026 no asegura que esté en la de 2027. Y como el cupo se agota, quien compra al final del año corre más riesgo de pagar la tarifa completa.",
+   "fuentes": [
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/ecuador-isd-impuesto-salida-divisas-tarifas-diferenciadas-sectores-productivos-farmaceutico-2027-decreto-noboa-140720/"
+    ],
+    [
+     "El Comercio",
+     "https://www.elcomercio.com/actualidad/negocios/impuesto-salida-divisas-nuevas-tarifas-2027-2026/"
+    ],
+    [
+     "UHN Plus, decreto y Registro Oficial",
+     "https://www.uhnplus.com/noboa-restablece-las-tarifas-reducidas-del-impuesto-a-la-salida-de-divisas-para-sectores-productivos-y-farmaceuticos-en-ecuador/"
+    ]
+   ],
+   "grafico": {
+    "titulo": "ISD por cada USD 10.000 pagados al exterior, USD",
+    "filas": [
+     [
+      "Tarifa general, 5%",
+      500
+     ],
+     [
+      "Productos de la lista, 2,5%",
+      250
+     ],
+     [
+      "Medicinas de la lista, 0%",
+      0
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "divisas",
+    "noventa",
+    "tasas"
+   ]
+  },
+  {
+   "id": "agentes",
+   "fecha": "31 dic",
+   "titulo": "El SRI cambia la lista de quienes deben retener impuestos desde hoy",
+   "bajada": "La Resolución 56 suma y retira agentes de retención y contribuyentes especiales. Quien entró y no retiene paga la multa de su bolsillo.",
+   "parrafos": [
+    "Un agente de retención es la empresa que, al pagar una factura, descuenta una parte del impuesto de su proveedor y se la entrega al SRI. No lo decide la empresa: la califica el SRI. El 31 de diciembre se publicó la Resolución NAC-DGERCGC26-00000056, en el Cuarto Suplemento del Registro Oficial 440, que actualiza esa lista y la de contribuyentes especiales, que también retienen.",
+    "Los recién calificados deben cumplir desde hoy. Los que salieron de la lista tenían esa obligación hasta ayer, aunque seguirán reteniendo en los casos en que la ley lo exija. Los nombres están en dos anexos que se publican en la Gaceta Tributaria del SRI. La resolución no ordena avisar a cada empresa. El SRI cambia el RUC de oficio.",
+    "Los porcentajes dependen de lo que se compra. En el impuesto a la renta se retiene 2% en bienes, 5% en servicios profesionales de una sociedad y 10% en honorarios de una persona natural. En el IVA, la regla general para un agente de retención es 30% del impuesto en bienes, 70% en servicios y 100% en servicios profesionales de personas naturales.",
+    "Hay que entregar el comprobante de retención hasta cinco días después de recibir la factura. También imprimir en los comprobantes la leyenda «Agente de Retención» o «Contribuyente Especial» con el número de la resolución."
+   ],
+   "significa": "Un ejemplo: compra mercadería por USD 1.000 más USD 150 de IVA. Retiene USD 20 de renta, 2% de 1.000, y USD 45 de IVA, 30% de 150. Son USD 65 que entrega al SRI. Si no los retiene, la multa es igual a lo no retenido, otros USD 65, más intereses, según el artículo 50 de la Ley de Régimen Tributario Interno. No entregar el comprobante cuesta 5% de lo retenido. Conviene revisar hoy el certificado del RUC y la Gaceta, antes de pagar la primera factura del año. También interesa a los proveedores: si su cliente entró en la lista, usted recibirá menos efectivo por cada factura y un comprobante que puede usar como crédito.",
+   "fuentes": [
+    [
+     "Registro Oficial 440, Cuarto Suplemento, Resolución 56",
+     "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNDM0MmMyNWYtM2M4Yy00NmNiLWFjNTktZGZjNzIwY2I2Y2I5LnBkZiJ9"
+    ],
+    [
+     "SRI, agentes de retención y contribuyentes especiales",
+     "https://www.sri.gob.ec/en/normativa-para-agentes-de-retencion-y-contribuyentes-especiales"
+    ],
+    [
+     "SRI, Resolución 9, porcentajes de renta",
+     "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/272ca6a9-d679-4b4e-8da0-fb4671cf5f8f/NAC-DGERCGC26-00000009_Ret_IR.pdf"
+    ],
+    [
+     "Ley de Régimen Tributario Interno, artículos 50 y 63",
+     "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/12c884d5-c8d9-4171-becc-1513b990b87a/LEY_DE_REGIMEN_TRIBUTARIO_INTERNO_LRTI.pdf"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "grandes",
+    "noventa"
+   ]
+  },
+  {
+   "id": "grandes",
+   "fecha": "31 dic",
+   "titulo": "519 grandes empresas estrenan porcentaje para pagar su renta por adelantado",
+   "bajada": "La Resolución 57 fija cuánto adelanta cada una al mes, de 0,79% a 10% de sus ingresos. A una pyme le importa por lo que no debe retenerles.",
+   "parrafos": [
+    "Las sociedades que el SRI llama grandes contribuyentes no esperan a que otros les retengan el impuesto a la renta: se lo retienen ellas mismas cada mes, sobre sus ingresos gravados. A eso se le llama autorretención. Lo que adelantan se descuenta del impuesto de fin de año.",
+    "La Resolución NAC-DGERCGC26-00000057, publicada el 31 de diciembre, asigna un porcentaje a cada empresa para los ingresos desde enero de 2027. Son 519 sociedades. La tarifa más común es 1,25% y la tienen 220 de ellas, según la firma BPONE.",
+    "La norma deja sin efecto las dos resoluciones anteriores con porcentajes, de noviembre de 2025 y enero de 2026."
+   ],
+   "significa": "Para las 519 es un asunto de caja: con USD 80.000 de ingresos gravados y una tarifa de 1,25%, adelantan USD 1.000 ese mes. Para una pyme que les compra, la regla es otra: no debe retenerles impuesto a la renta, porque ellas ya lo hacen. La ley deja como excepción sobre todo los pagos del sector público. Retener por error obliga a corregir comprobantes y declaraciones. Vale la pena comprobar en la lista si un proveedor grande, como un banco, una cementera o un distribuidor, consta ahí.",
+   "fuentes": [
+    [
+     "Registro Oficial 440, Cuarto Suplemento, Resolución 57",
+     "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNDM0MmMyNWYtM2M4Yy00NmNiLWFjNTktZGZjNzIwY2I2Y2I5LnBkZiJ9"
+    ],
+    [
+     "BPONE, análisis",
+     "https://bp-one.com/autorretencion-grandes-contribuyentes-2027/"
+    ],
+    [
+     "Ley de Régimen Tributario Interno, artículo 45",
+     "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/12c884d5-c8d9-4171-becc-1513b990b87a/LEY_DE_REGIMEN_TRIBUTARIO_INTERNO_LRTI.pdf"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Sociedades según su porcentaje de autorretención",
+    "filas": [
+     [
+      "1,25%",
+      220
+     ],
+     [
+      "2,25%",
+      68
+     ],
+     [
+      "3%",
+      38
+     ],
+     [
+      "4%",
+      23
+     ],
+     [
+      "5%",
+      16
+     ],
+     [
+      "Otros porcentajes",
+      154
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "agentes",
+    "recaudacion"
+   ]
+  },
+  {
+   "id": "noventa",
+   "fecha": "1 ene",
+   "titulo": "Lo que una empresa debe decidir entre enero y abril, mes por mes",
+   "bajada": "Las declaraciones tienen fecha. Las decisiones que definen cuánto se paga se toman antes, mientras se cierra la contabilidad de 2026.",
+   "parrafos": [
+    "Enero. Se declara el IVA del segundo semestre de 2026, para quien lo presenta cada seis meses, y empieza el reporte anual de sueldos y retenciones de los trabajadores, el RDEP, que sigue en febrero. El rol de enero es el primero con el salario básico de USD 500 y con aportes al IESS sobre los décimos que se pagan cada mes.",
+    "Febrero. Tocan el anexo de gastos personales de 2026 y el reporte de beneficiarios finales, que dice al SRI qué personas están detrás de cada sociedad. Es también el mes para cerrar el resultado de 2026 con sustento: cuentas por cobrar que ya no se recuperan, inventario dañado, gastos sin factura válida.",
+    "Marzo. Declaran renta las personas naturales del régimen general. En Costa y Galápagos se paga el décimo cuarto: USD 500 por trabajador con el año completo.",
+    "Abril. Declaran renta las sociedades y los emprendedores del RIMPE, el régimen simplificado. Hasta el 15 se paga a los trabajadores 15% de las utilidades.",
+    "Y una fecha más lejana que se decide desde ahora: el 31 de julio. Una sociedad que llegue a ese día con más de USD 100.000 de utilidades sin repartir ni sumar a su capital paga en agosto un anticipo de impuesto sobre todo ese saldo."
+   ],
+   "significa": "Un ejemplo para medir la caja. Una sociedad que ganó USD 50.000 en 2026 debe a sus trabajadores 15%, USD 7.500. Sobre los USD 42.500 que quedan paga renta; con la tarifa general de 25% son USD 10.625. En total, USD 18.125 que salen en abril, menos lo que ya le retuvieron. Con seis trabajadores en la Costa, marzo suma USD 3.000 de décimo cuarto. Y si guarda USD 200.000 de utilidades al 31 de julio, el anticipo es de 0,75%, USD 1.500. No es una multa: se recupera si reparte o capitaliza dentro del plazo de la ley. El día exacto de cada declaración depende del noveno dígito del RUC.",
+   "fuentes": [
+    [
+     "El Comercio, calendario tributario 2027",
+     "https://www.elcomercio.com/actualidad/negocios/calendario-tributario-2027-fechas-declaracion-impuestos-ecuador-2026/"
+    ],
+    [
+     "El Mercurio, fechas del SRI",
+     "https://elmercurio.com.ec/nacional/2026/12/28/declarar-impuestos-sri-2027/"
+    ],
+    [
+     "AVL, décimos con aportes al IESS",
+     "https://avl.com.ec/los-decimos-pagaran-aportes-al-iess-desde-enero-de-2027/"
+    ],
+    [
+     "Ley de Régimen Tributario Interno, artículos 37 y 39.2.1",
+     "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/12c884d5-c8d9-4171-becc-1513b990b87a/LEY_DE_REGIMEN_TRIBUTARIO_INTERNO_LRTI.pdf"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Pagos de abril de una sociedad que ganó USD 50.000, USD",
+    "filas": [
+     [
+      "Utilidades a trabajadores",
+      7500
+     ],
+     [
+      "Impuesto a la renta",
+      10625
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "agentes",
+    "tasas",
+    "isd"
+   ]
+  },
+  {
+   "id": "turnos",
+   "fecha": "31 dic",
+   "titulo": "El toque de queda empieza el lunes y el decreto no nombra a los turnos de noche",
+   "bajada": "El Decreto 576 rige del 4 al 10 de enero, de 00:00 a 05:00, en Guayas, El Oro, Manabí, Esmeraldas, Los Ríos y Santa Elena.",
+   "parrafos": [
+    "El Presidente firmó el 31 de diciembre el Decreto Ejecutivo 576, que suspende la libertad de tránsito en esas horas. Empieza a las 00:00 del lunes 4 y termina a las 05:00 del domingo 10.",
+    "La prensa no resume igual las excepciones. Primicias menciona solo a personal de salud, equipos de emergencia, fiscales y abogados en audiencias de flagrancia, y medios de comunicación identificados. El Comercio añade que el texto resguarda los servicios públicos y los sectores estratégicos, y que pide a las fuerzas de seguridad evaluar cada caso de necesidad.",
+    "En ninguno de los dos resúmenes aparecen la carga, las fábricas con turno de noche ni la seguridad privada. El ministro del Interior dijo que no habrá salvoconductos, es decir, permisos escritos para circular. El aeropuerto de Guayaquil seguirá operando: el pasajero circula con su pase de abordar."
+   ],
+   "significa": "Toca a empacadoras, panaderías, hoteles, vigilancia y transporte que se mueven de madrugada en esas seis provincias. Son cinco horas por noche durante siete noches, 35 en total. Quedan hoy, sábado y domingo para decidir: adelantar la salida del turno, hacer que la gente entre antes de medianoche y salga después de las cinco, o parar. Las horas extra o la producción perdida son el costo visible. El otro es legal y recae en el trabajador: incumplir una orden de autoridad se castiga con uno a tres años de prisión, según la norma que cita La República. No toca a la Sierra ni a la Amazonía, salvo por la carga que cruza la Costa de noche.",
+   "fuentes": [
+    [
+     "Primicias, Decreto 576",
+     "https://www.primicias.ec/seguridad/toque-queda-ecuador-enero2027-decreto-ejecutivo-daniel-noboa-elnino-140558/"
+    ],
+    [
+     "El Comercio, contenido del decreto",
+     "https://www.elcomercio.com/actualidad/seguridad/noboa-oficializa-toque-de-queda-enero-2027-seis-provincias-2026/"
+    ],
+    [
+     "El Comercio, aeropuerto de Guayaquil",
+     "https://www.elcomercio.com/actualidad/seguridad/aeropuerto-guayaquil-mantendra-operaciones-durante-toque-queda/"
+    ],
+    [
+     "La República",
+     "https://www.larepublica.ec/blog/2026/12/30/seis-provincias-volveran-al-toque-de-queda-desde-el-lunes-4-de-enero/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "gasolina",
+    "cacao"
+   ]
+  },
+  {
+   "id": "tasas",
+   "fecha": "1 ene",
+   "titulo": "El crédito para empresas empieza 2027 más barato que hace un año",
+   "bajada": "La tasa promedio de las pymes baja de 9,65% a 8,59% en doce meses. La de consumo casi no se mueve.",
+   "parrafos": [
+    "El Banco Central publicó las tasas de enero de 2027. Una pyme paga en promedio 8,59% al año, frente a 9,65% en enero de 2026. La empresa mediana, que el Banco Central llama segmento empresarial, paga 8,66%, antes 9,91%. La corporativa, 6,91%, antes 7,74%.",
+    "También bajaron los máximos que la ley permite cobrar. Para una pyme el tope es 9,25%; hace un año era 10,91%. Quien tomó un crédito a comienzos de 2026 puede estar pagando hoy más que el máximo actual.",
+    "En consumo no hubo alivio: el promedio es 15,63%, frente a 15,79%, y el tope sigue en 16,77%. Y al ahorrista le pagan menos: un depósito a plazo rinde 4,97% en promedio, frente a 5,59% hace un año.",
+    "Frente a diciembre el movimiento es mixto. Bajó el promedio empresarial, de 9,18% a 8,66%, y subió un poco el de las pymes, de 8,52% a 8,59%."
+   ],
+   "significa": "Un punto de tasa son USD 100 al año por cada USD 10.000 que se deben. Una pyme que mantiene USD 10.000 de deuda durante un año paga en promedio USD 859 de interés; con la tasa de enero de 2026 pagaba USD 965. Son USD 106 menos. La baja no llega sola a un crédito ya firmado con tasa fija: hay que pedir una renegociación o comparar con otro banco, contando los costos de cambiarse. Toca a quien tenga deuda de 2025 o de inicios de 2026. El promedio no asegura esa tasa a cada empresa: el banco mira sus balances y su historial.",
+   "fuentes": [
+    [
+     "Banco Central, tasas de enero de 2027",
+     "https://contenido.bce.fin.ec/documentos/Estadisticas/SectorMonFin/TasasInteres/Indice.htm"
+    ],
+    [
+     "Banco Central, tasas de enero de 2026",
+     "https://contenido.bce.fin.ec/documentos/Estadisticas/SectorMonFin/TasasInteres/TasasVigentes012026.htm"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Tasa promedio de crédito, porcentaje anual",
+    "filas": [
+     [
+      "Pymes, ene. 2026",
+      9.65
+     ],
+     [
+      "Pymes, ene. 2027",
+      8.59
+     ],
+     [
+      "Empresarial, ene. 2026",
+      9.91
+     ],
+     [
+      "Empresarial, ene. 2027",
+      8.66
+     ],
+     [
+      "Consumo, ene. 2026",
+      15.79
+     ],
+     [
+      "Consumo, ene. 2027",
+      15.63
+     ]
+    ],
+    "decimales": 2,
+    "sufijo": "%"
+   },
+   "conecta": [
+    "divisas",
+    "noventa"
+   ]
+  },
+  {
+   "id": "recaudacion",
+   "fecha": "31 dic",
+   "titulo": "El SRI ya recaudó más de lo previsto para todo 2026, con un mes por contar",
+   "bajada": "Entre enero y noviembre entraron USD 22.817 millones, 17% más que en el mismo período de 2025. La mitad es IVA.",
+   "parrafos": [
+    "La meta para los doce meses era de USD 21.149 millones y se superó en once. El IVA aportó USD 11.775 millones, 17,4% más, y el impuesto a la renta, USD 7.488 millones. El impuesto a la salida de divisas dejó USD 1.351,9 millones, 14,8% más.",
+    "Parte del aumento viene de reglas nuevas. Desde marzo de 2026 algunos alimentos que tenían IVA de 0% pagan 15%, y se redujeron las devoluciones a adultos mayores y personas con discapacidad. El comercio es la actividad que más aporta: una de cada tres partes del total.",
+    "La Aduana informó por su lado USD 5.127 millones en tributos a las importaciones en 2026, USD 776 millones más que en 2025. Las dos cifras no se suman, porque el IVA de lo importado se cobra en la aduana."
+   ],
+   "significa": "Los impuestos crecieron mucho más que la economía: el índice mensual de actividad subió 3% entre enero y octubre. Una misma empresa puede vender casi lo mismo y entregar más impuesto, y eso se siente en la caja, porque el IVA se cobra al cliente pero se paga al SRI en fecha fija. A quien vende a crédito le pesa más: entrega un IVA que todavía no cobró. Por cada USD 10.000 vendidos a crédito son USD 1.500 de IVA, menos el que pagó en sus compras. Para el Estado es un alivio que ayuda a pagar proveedores, aunque el gasto por El Niño va en sentido contrario.",
+   "fuentes": [
+    [
+     "Primicias, con datos del SRI",
+     "https://www.primicias.ec/economia/recaudacion-impuestos-ecuador-noviembre-iva-ice-isd-renta-140596/"
+    ],
+    [
+     "Primicias, con datos de la Aduana",
+     "https://www.primicias.ec/economia/aduana-recaudacion-aranceles-tributos-2026-importaciones-mercancias-140702/"
+    ],
+    [
+     "El Diario, actividad económica",
+     "https://www.eldiario.ec/ecuador/mas-empleo-y-mayores-exportaciones-asi-llega-la-economia-ecuatoriana-al-cierre-de-2026-30122026/"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Recaudación del SRI, millones de USD",
+    "filas": [
+     [
+      "Ene. a nov. de 2025",
+      19564
+     ],
+     [
+      "Meta de todo 2026",
+      21149
+     ],
+     [
+      "Ene. a nov. de 2026",
+      22817
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "grandes",
+    "isd"
+   ]
+  },
+  {
+   "id": "cacao",
+   "fecha": "31 dic",
+   "titulo": "El Niño llega al cacao: los gremios temen perder 23% de la producción",
+   "bajada": "El balance oficial al 31 de diciembre cuenta 34.567 hectáreas de cultivos perdidas y 22.813 afectadas, sobre todo en Guayas y Los Ríos.",
+   "parrafos": [
+    "La Secretaría de Gestión de Riesgos cierra el año con 112 fallecidos y 395.728 personas afectadas en las 24 provincias. En el campo, los cultivos más golpeados son cacao, arroz y maíz.",
+    "El dato nuevo es el cacao, uno de los principales productos de exportación del país. Los gremios advierten que la producción del próximo año puede caer hasta 23%. Es una estimación del sector, no una cifra oficial. A diferencia del arroz, que se vuelve a sembrar en meses, un árbol de cacao dañado tarda años en recuperarse.",
+    "En vías van más de 108 kilómetros dañados, 25 puentes colapsados y otros 88 afectados. El comité que vigila El Niño advirtió que el 2 de enero pueden crecer los ríos en Esmeraldas y, de forma excepcional, en el sur de Manabí, Santa Elena y Guayas."
+   ],
+   "significa": "Para un exportador de cacao, una caída de 23% significa que de cada 100 sacos tendría 77. Si vendió a futuro con volumen fijo, el riesgo es no poder entregar. Al comerciante de las zonas cacaoteras le llega después: menos cosecha es menos dinero en manos de sus clientes. Y quien vende a crédito a agricultores debe contar con que algunos pedirán aplazar: la ley de alivio les permite solicitarlo a bancos y cooperativas. No toca por igual a la Sierra, donde el golpe viene por el transporte.",
+   "fuentes": [
+    [
+     "La República, balance de la Secretaría de Gestión de Riesgos",
+     "https://www.larepublica.ec/blog/2026/12/31/la-otra-cara-del-fin-de-ano-en-ecuador-el-nino-deja-112-fallecidos-y-mas-de-57-000-hectareas-de-cultivos-comprometidas/"
+    ],
+    [
+     "El Comercio, pronóstico del comité Erfen",
+     "https://www.elcomercio.com/actualidad/ecuador/el-fenomeno-de-el-nino-entra-en-fase-madura-y-preven-mas-lluvias-en-ecuador/"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Cultivos golpeados por El Niño, hectáreas",
+    "filas": [
+     [
+      "Perdidas",
+      34566.87
+     ],
+     [
+      "Afectadas",
+      22813.18
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "gasolina",
+    "turnos",
+    "divisas"
+   ]
+  },
+  {
+   "id": "crudo",
+   "fecha": "31 dic",
+   "titulo": "El petróleo cierra 2026 con 41% de alza y vuelve a pasar de USD 80",
+   "bajada": "El WTI terminó el año en USD 80,87 y el Brent en USD 90,33, por el temor a nuevos ataques de Estados Unidos a Irán.",
+   "parrafos": [
+    "Solo el 31 de diciembre el WTI, la referencia para el crudo ecuatoriano, subió 5,9%, y el Brent, la referencia europea, 7,1%. En el año ganaron 40,8% y 48,5%.",
+    "El presidente Trump dijo que no ha decidido si ataca. Irán respondió que está listo para la guerra. La marina iraní afirma que varios petroleros chocaron con minas cerca del estrecho de Ormuz, por donde sale buena parte del petróleo del Golfo; la agencia Reuters no pudo verificarlo. Catar y Omán median para bajar la tensión.",
+    "Buena parte del salto responde al temor. Por eso el precio puede caer tan rápido como subió si hay acuerdo."
+   ],
+   "significa": "El crudo ecuatoriano se vende entre USD 6 y USD 9 por debajo del WTI: serían entre USD 72 y USD 75 por barril, frente a los USD 66 con que el Estado hizo su presupuesto de 2027. Si el precio se mantuviera, le entra más dinero. Pero también paga más por los combustibles que importa, y con la refinería de Esmeraldas parada importa más. Para empresas y hogares la fecha es el 12 de enero, cuando cambian los precios: pueden subir hasta 5%, de USD 3,08 a USD 3,23 el galón de Extra. Ese es el tope de la norma, no un pronóstico. Con el petróleo en este nivel, una baja fuerte es menos probable.",
+   "fuentes": [
+    [
+     "Primicias, con AFP y EFE",
+     "https://www.primicias.ec/economia/precios-petroleo-record-2026-guerra-iran-estados-unidos-trump-140711/"
+    ],
+    [
+     "Global Oil Shock, cierre del 31 de diciembre",
+     "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+    ],
+    [
+     "Ecuador Noticias 360, precio del presupuesto",
+     "https://ecuadornoticias360.com/economia/bce-proyecta-crudo-barril-proforma-2027-20260921.html"
+    ],
+    [
+     "Primicias, combustibles",
+     "https://www.primicias.ec/economia/precio-gasolina-extra-ecopais-diesel-diciembre2026-enero2027-ecuador-139276/"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Precio del barril, USD",
+    "filas": [
+     [
+      "WTI, cierre de 2025",
+      57.42
+     ],
+     [
+      "WTI, cierre de 2026",
+      80.87
+     ],
+     [
+      "Brent, cierre de 2025",
+      60.85
+     ],
+     [
+      "Brent, cierre de 2026",
+      90.33
+     ]
+    ],
+    "decimales": 2,
+    "sufijo": ""
+   },
+   "conecta": [
+    "gasolina",
+    "divisas"
+   ]
+  },
+  {
+   "id": "divisas",
+   "fecha": "31 dic",
+   "titulo": "El euro pierde 10% frente al dólar: quien vende a Europa cobra menos",
+   "bajada": "Es su peor año desde 2015. El mercado espera otra alza de la tasa de Estados Unidos el 27 de enero.",
+   "parrafos": [
+    "Un euro valía cerca de USD 1,175 hace un año y terminó 2026 en torno a USD 1,058. La razón principal es la Reserva Federal, el banco central de Estados Unidos: subió su tasa dos veces en 2026, hasta un rango de 4,00% a 4,25%. Cuando esa tasa sube, guardar dinero en dólares paga más y el dólar se encarece.",
+    "La siguiente reunión es el 27 de enero y el mercado da 85% de probabilidad a una nueva alza de un cuarto de punto. El bono de Estados Unidos a diez años rinde ya 5,20%.",
+    "El dólar no subió frente a todos. Ganó cerca de 3,6% frente al sol peruano, pero perdió 7,7% frente al peso colombiano y cerca de 4,6% frente al yuan chino. Para Ecuador, que usa el dólar, cada vecino y cada cliente cuenta una historia distinta."
+   ],
+   "significa": "Un exportador que factura 10.000 euros recibía USD 11.750 hace un año y hoy USD 10.580: USD 1.170 menos por la misma venta. Toca a flores, cacao, camarón y banano con contratos en euros; si el contrato está en dólares, el que siente el alza es el comprador, que puede pedir rebaja. Al importador de maquinaria o vino europeo le conviene: paga menos dólares. Con China ocurre lo contrario, y comprar allá cuesta algo más. Frente a Colombia, el producto ecuatoriano llega más barato. Para el Estado, endeudarse afuera costaría cerca de 10,81%: el 5,20% del bono más el riesgo país, que está en 561 puntos, es decir, 5,61%.",
+   "fuentes": [
+    [
+     "FXStreet",
+     "https://www.fxstreet.com/news/euro-heads-for-worst-year-since-2015-amid-hawkish-fed-outlook-202612311352"
+    ],
+    [
+     "Infobae, peso colombiano y fecha de la Reserva Federal",
+     "https://www.infobae.com/colombia/2027/01/01/el-peso-colombiano-fue-la-unica-moneda-de-america-latina-que-se-fortalecio-frente-al-dolar-en-2026-asi-cerro-y-lo-que-viene-para-2027/"
+    ],
+    [
+     "The Daily Letter, cierre del euro",
+     "https://dailyletter.us/story/dollar-closes-2026-107-10-best-year-since-2015-euro-falls-9-9-percent"
+    ],
+    [
+     "Restricted Handling, cierre del yuan",
+     "https://restrictedhandling.substack.com/p/rh-1127-last-2448-hrs-eu-lng-ban"
+    ],
+    [
+     "Portfolio Terminal, bono a diez años",
+     "https://portfolio-terminal.com/markets/stock-market-close/december-31-2026"
+    ],
+    [
+     "Datulis, riesgo país",
+     "https://datulis.com/monetario-y-financiero/riesgo-pais/ecuador"
+    ],
+    [
+     "El Comercio de Perú, cierre del sol",
+     "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-jueves-31-de-diciembre-cual-es-la-cotizacion-tipo-de-cambio-segun-bcrp-sunat-ocona-compra-y-venta-dolares-sbs-cotizacion-noticia/"
+    ]
+   ],
+   "grafico": {
+    "titulo": "Lo que recibe un exportador por 10.000 euros, USD",
+    "filas": [
+     [
+      "Hace un año",
+      11750
+     ],
+     [
+      "Hoy",
+      10580
+     ]
+    ],
+    "decimales": 0,
+    "sufijo": ""
+   },
+   "conecta": [
+    "tasas",
+    "crudo",
+    "cobre"
+   ]
+  },
+  {
+   "id": "cobre",
+   "fecha": "31 dic",
+   "titulo": "Estados Unidos cobra desde hoy 15% a la importación de cobre refinado",
+   "bajada": "La tarifa subirá a 30% en enero de 2028. El precio del metal en ese país saltó casi 10% en un día.",
+   "parrafos": [
+    "El presidente Trump firmó la proclamación el 30 de diciembre. Alcanza al cobre refinado, el metal ya procesado. Chile aporta 46% de lo que Estados Unidos compra; le siguen Canadá, República Democrática del Congo, Perú y México. No se han anunciado exenciones, aunque se espera que los proveedores las pidan.",
+    "El cobre cerró el 31 de diciembre en USD 6,02 la libra en el mercado de Estados Unidos, 9,8% más en un día. Las mineras con operaciones en ese país subieron en la bolsa."
+   ],
+   "significa": "Ecuador vende cobre como concentrado, es decir, mineral sin refinar, y la proclamación habla del refinado: el golpe directo es para Chile y Perú. Lo que sí llega es el precio. Cables, motores, transformadores y tuberías llevan cobre, y un fabricante de Estados Unidos trasladará el costo. Una constructora, un instalador eléctrico o un importador de equipos debe preguntar a su proveedor cuánto tiempo sostiene la cotización. Si el cobre que Estados Unidos deje de comprar se ofrece en otros mercados, el precio fuera de ese país podría no subir igual: comparar origen vale dinero.",
+   "fuentes": [
+    [
+     "SRN News, con información de Reuters",
+     "https://srnnews.com/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1/"
+    ],
+    [
+     "The Fed Up Report, cierre del cobre",
+     "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ebf"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "divisas",
+    "isd"
+   ]
+  },
+  {
+   "id": "gasolina",
+   "fecha": "31 dic",
+   "titulo": "La falta de gasolina Extra llega a nueve provincias y no hay fecha de normalización",
+   "bajada": "Las filas pasaron de la Sierra norte al centro, a la Amazonía y a Guayas. La refinería de Esmeraldas seguía parada al 31 de diciembre.",
+   "parrafos": [
+    "Hay escasez en Carchi, Imbabura, Pichincha, Cotopaxi, Tungurahua, Chimborazo, Napo, Orellana y Guayas. En Ibarra, 6 de las 19 estaciones recibieron combustible el 30 de diciembre, con reservas para cuatro o cinco horas. En Tulcán falta también diésel.",
+    "Petroecuador programó 920.000 galones diarios de Extra desde El Beaterio, la terminal de Quito, y el Gobierno anunció 10% más de despachos. El ministro de Energía sostiene que no hay escasez, sino una demanda inusual por nerviosismo. Los distribuidores dicen recibir hasta 22% menos de lo que necesitan. Un experto consultado por Primicias no espera mejoras en dos o tres días, sino la próxima semana.",
+    "La refinería se detuvo el 25 de diciembre por las inundaciones. A eso se suman un ducto perforado a inicios de mes y una tubería submarina rota. El país produce cerca de 30% del combustible que consume, según un gremio del sector; el resto se importa."
+   ],
+   "significa": "Toca a repartidores, taxis, transporte liviano y a todo negocio que entrega a domicilio en esas provincias. El precio no cambia hasta el 11 de enero: USD 3,08 el galón de Extra. El costo está en el tiempo. Un conductor que pierde una hora diaria en fila durante cinco días pierde 5 de sus 40 horas de trabajo, 12,5% de la semana. Agrupar entregas por zona y avisar plazos más largos a los clientes cuesta menos que incumplir.",
+   "fuentes": [
+    [
+     "El Comercio",
+     "https://www.elcomercio.com/actualidad/negocios/falta-gasolina-quito-ecuador-feriado/"
+    ],
+    [
+     "Primicias",
+     "https://www.primicias.ec/economia/escasez-gasolina-extra-quito-estaciones-cerradas-filas-carros-31diciembre-140703/"
+    ],
+    [
+     "El Mercurio",
+     "https://elmercurio.com.ec/principal/2026/12/31/escasez-de-gasolina-extra-se-extiende-a-nueve-provincias-y-deja-largas-filas/"
+    ]
+   ],
+   "grafico": null,
+   "conecta": [
+    "crudo",
+    "turnos"
+   ]
+  }
+ ],
+ "breves": [
+  [
+   "Los pagos con tarjeta o por courier a casas de apuestas deportivas registradas tendrán desde hoy una retención de 3% sobre el total: USD 0,60 por cada USD 20. La descuenta el banco o el courier, por cuenta de quien paga.",
+   "Registro Oficial 440, Resolución 55",
+   "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNDM0MmMyNWYtM2M4Yy00NmNiLWFjNTktZGZjNzIwY2I2Y2I5LnBkZiJ9"
+  ],
+  [
+   "El IVA de 8% en servicios turísticos está previsto solo para hoy, mañana y el domingo 3. El decreto rige desde su publicación en el Registro Oficial: quien factura debe confirmarla y volver a 15% el lunes.",
+   "El Comercio",
+   "https://www.elcomercio.com/actualidad/negocios/hoteles-restaurantes-iva-8-turismo-feriado-ano-nuevo-2027-2026/"
+  ],
+  [
+   "La nueva Ley de Seguridad Social de las Fuerzas Armadas se publicó el 31 de diciembre. El Estado pondrá 60% del costo anual de las pensiones de retiro, invalidez y muerte, un gasto fijo para el presupuesto.",
+   "Lexis",
+   "https://www.lexis.com.ec/noticias/registro-oficial-del-dia-ley-organica-de-seguridad-social-de-las-fuerzas-armadas"
+  ],
+  [
+   "Wall Street cerró 2026 con cuatro bajas seguidas, pero con ganancia en el año: 6,1% el S&P 500 y 5,4% el Nasdaq.",
+   "Portfolio Terminal",
+   "https://portfolio-terminal.com/markets/stock-market-close/december-31-2026"
+  ],
+  [
+   "El riesgo país tocó en 2026 un mínimo de 383 puntos, el 15 de junio, y cerró el 30 de diciembre en 561, con el golpe de El Niño de por medio.",
+   "La República y Datulis",
+   "https://www.larepublica.ec/blog/2026/12/31/ecuador-cierra-2026-con-un-riesgo-pais-bajo-contenido-en-torno-a-los-554-puntos-resistiendo-el-embate-del-fenomeno-de-el-nino/"
+  ]
+ ],
+ "mercados": {
+  "resumen": "El petróleo despidió 2026 al alza: el WTI cerró en USD 80,87 y el Brent en USD 90,33. El oro terminó en USD 3.596,70 la onza y el euro, cerca de USD 1,058. Un dólar equivale a 3.466,66 pesos colombianos, 3,484 soles y 6,669 yuanes. En Ecuador, el riesgo país cerró el 30 de diciembre en 561 puntos y una pyme paga en promedio 8,59% por su crédito. La inflación anual fue de 2,0% en noviembre y la economía creció 5,3% en el tercer trimestre, frente al mismo trimestre de 2025.",
+  "tablas": [
+   {
+    "titulo": "El país",
+    "cabecera": [
+     "",
+     "Último",
+     "Hace un año"
+    ],
+    "filas": [
+     [
+      "Inflación anual, nov.",
+      "2,00%",
+      "1,91% en dic. 2025"
+     ],
+     [
+      "PIB, tercer trimestre",
+      "5,3%",
+      "frente al mismo trimestre de 2025"
+     ],
+     [
+      "PIB de 2026, millones de USD",
+      "136.017",
+      "130.321"
+     ],
+     [
+      "Empleo adecuado, nov.",
+      "41,3%",
+      "36,3%"
+     ],
+     [
+      "Desempleo, nov.",
+      "2,8%",
+      "3,3%"
+     ],
+     [
+      "Riesgo país, 30 dic.",
+      "561",
+      "502 al cierre de 2025"
+     ],
+     [
+      "Reservas, millones de USD, 24 dic.",
+      "11.209,7",
+      "9.795,1 al 31 dic. 2025"
+     ],
+     [
+      "Tasa corporativa, ene.",
+      "6,91%",
+      "7,74%"
+     ],
+     [
+      "Tasa empresarial, ene.",
+      "8,66%",
+      "9,91%"
+     ],
+     [
+      "Tasa pymes, ene.",
+      "8,59%",
+      "9,65%"
+     ],
+     [
+      "Tasa consumo, ene.",
+      "15,63%",
+      "15,79%"
+     ],
+     [
+      "Depósitos a plazo, ene.",
+      "4,97%",
+      "5,59%"
+     ]
+    ],
+    "nota": "El PIB en dólares de 2026 es previsión del Banco Central; el de 2025 es preliminar. Las tasas son el promedio de cada segmento y se comparan con enero de 2026. Riesgo país: J.P. Morgan, en Datulis."
+   },
+   {
+    "titulo": "Mercados y monedas",
+    "cabecera": [
+     "",
+     "Último",
+     "Hace un año"
+    ],
+    "filas": [
+     [
+      "Petróleo WTI, USD, 31 dic.",
+      "80,87",
+      "57,42"
+     ],
+     [
+      "Petróleo Brent, USD, 31 dic.",
+      "90,33",
+      "60,85"
+     ],
+     [
+      "S&P 500, puntos, 31 dic.",
+      "7.266",
+      "unos 6.845"
+     ],
+     [
+      "Nasdaq, puntos, 31 dic.",
+      "24.493",
+      "unos 23.243"
+     ],
+     [
+      "Bono EE. UU. a 10 años, 31 dic.",
+      "5,20%",
+      "4,11%"
+     ],
+     [
+      "Oro, USD la onza, 31 dic.",
+      "3.596,70",
+      "4.341,10"
+     ],
+     [
+      "Euro, USD, 31 dic.",
+      "1,058",
+      "unos 1,175"
+     ],
+     [
+      "Yuan por dólar, 31 dic.",
+      "6,669",
+      "6,989"
+     ],
+     [
+      "Peso colombiano por dólar, 1 ene.",
+      "3.466,66",
+      "3.757,08"
+     ],
+     [
+      "Sol peruano por dólar, 31 dic.",
+      "3,484",
+      "unos 3,364"
+     ],
+     [
+      "Tasa de la Reserva Federal",
+      "4,00% a 4,25%",
+      "3,50% a 3,75%"
+     ]
+    ],
+    "nota": "Petróleo y oro: contratos a futuro. Hace un año: cierre de 2025, salvo el bono, que es del 29 de diciembre de 2025. En doce meses el dólar subió frente al euro y al sol, y bajó frente al yuan y al peso colombiano. La tasa del peso colombiano rige hasta el 4 de enero. El euro es la cotización del 31 de diciembre, antes del cierre."
+   },
+   {
+    "titulo": "Ecuador y sus vecinos",
+    "cabecera": [
+     "",
+     "Crece",
+     "Inflación",
+     "Riesgo",
+     "PIB por persona"
+    ],
+    "resalta": "Ecuador",
+    "filas": [
+     [
+      "Ecuador",
+      "2,6%",
+      "2,0%",
+      "561",
+      "7.575"
+     ],
+     [
+      "Perú",
+      "3,0%",
+      "6,27%",
+      "136",
+      "11.498"
+     ],
+     [
+      "Colombia",
+      "2,1%",
+      "6,62%",
+      "254",
+      "10.726"
+     ],
+     [
+      "Chile",
+      "-0,5%",
+      "4,8%",
+      "117",
+      "19.961"
+     ],
+     [
+      "Brasil",
+      "2,0%",
+      "4,82%",
+      "207",
+      "12.397"
+     ],
+     [
+      "México",
+      "1,9%",
+      "3,88%",
+      "253",
+      "16.191"
+     ]
+    ],
+    "nota": "Crecimiento de 2026: proyección de la CEPAL, diciembre. Inflación anual a noviembre. Riesgo país al 30 de diciembre, en puntos: J.P. Morgan, en Datulis. PIB por persona en USD: Fondo Monetario."
+   }
+  ],
+  "series": [
+   {
+    "titulo": "Inflación anual de Ecuador",
+    "grafico": {
+     "titulo": "En porcentaje",
+     "filas": [
+      [
+       "2021",
+       1.94
+      ],
+      [
+       "2022",
+       3.74
+      ],
+      [
+       "2023",
+       1.35
+      ],
+      [
+       "2024",
+       0.53
+      ],
+      [
+       "2025",
+       1.91
+      ],
+      [
+       "2026, nov.",
+       2
+      ]
+     ],
+     "decimales": 2,
+     "sufijo": "%"
+    },
+    "nota": "A diciembre de cada año; 2026 es a noviembre. Banco Central e INEC."
+   },
+   {
+    "titulo": "PIB de Ecuador en dólares",
+    "grafico": {
+     "titulo": "Millones de USD",
+     "filas": [
+      [
+       "2024",
+       123802
+      ],
+      [
+       "2025",
+       130321
+      ],
+      [
+       "2026",
+       136017
+      ],
+      [
+       "2027",
+       142725
+      ]
+     ],
+     "decimales": 0,
+     "sufijo": ""
+    },
+    "nota": "Descontados los precios, la economía cayó 1,9% en 2024 y creció 3,7% en 2025; el Banco Central prevé 2,7% en 2026 y 2,5% en 2027. 2024 es provisional, 2025 preliminar; 2026 y 2027 son previsiones de septiembre."
+   },
+   {
+    "titulo": "Salario básico en Ecuador",
+    "grafico": {
+     "titulo": "USD al mes",
+     "filas": [
+      [
+       "2023",
+       450
+      ],
+      [
+       "2024",
+       460
+      ],
+      [
+       "2025",
+       470
+      ],
+      [
+       "2026",
+       482
+      ],
+      [
+       "2027",
+       500
+      ]
+     ],
+     "decimales": 0,
+     "sufijo": ""
+    },
+    "nota": "Valor fijado para cada año. El de 2027 rige desde hoy y es 3,73% mayor que el de 2026."
+   }
+  ],
+  "recordar": {
+   "titulo": "Un número para tener presente: 8,59%",
+   "texto": "Es la tasa que paga en promedio una pyme por su crédito en enero. Dicho en dinero, son USD 859 al año por cada USD 10.000 de deuda. Hace un año eran USD 965. Si su crédito es de esa época, puede ser buen momento para conversar con el banco.",
+   "repaso": ""
+  }
+ },
+ "audio": null
+}
